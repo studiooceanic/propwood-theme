@@ -113,15 +113,15 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
 .pw-hero { padding-bottom: calc(clamp(56px, 8vw, 110px) + 90px); }
 
 .pw-clients {
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  z-index: 3;
+  /* position: absolute; */
+  /* left: 0; right: 0; bottom: 0; */
+  /* z-index: 3; */
   padding: 26px 0;
-  overflow: hidden;
-  background: linear-gradient(0deg, rgba(20, 14, 16, .7), transparent);
+  /* overflow: hidden; */
+  /* background: linear-gradient(0deg, rgba(20, 14, 16, .7), transparent); */
   /* soft fade at the left and right edges */
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-          mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  /* -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); */
+          /* mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); */
 }
 .pw-clients__track {
   display: flex;
@@ -139,7 +139,7 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
   list-style: none;
 }
 .pw-clients__list img {
-  height: 34px;
+  height: 65px;
   width: auto;
   max-width: 130px;
   object-fit: contain;
@@ -256,7 +256,7 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
 }
 
 /* ---------- 5. Shared section spacing ---------- */
-.pw-section { padding: clamp(72px, 9vw, 128px) 0; }
+.pw-section { padding: clamp(72px, 9vw, 90px) 0; }
 .pw-section--white { background: var(--white); }
 .pw-section__title { margin-bottom: clamp(40px, 5vw, 72px); }
 .pw-section__title-row { margin-bottom: clamp(28px, 4vw, 48px); }
