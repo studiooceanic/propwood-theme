@@ -19,7 +19,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps            # use "ftp" if your host doesn't support FTPS
           local-dir: ./
-          server-dir: /public_html/wp-content/themes/propwood-theme/
+          server-dir: /public_html/beta/wp-content/themes/propwood-theme/
           exclude: |
             **/.git*
             **/.git*/**
