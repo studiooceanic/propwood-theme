@@ -16,14 +16,14 @@ get_header(); ?>
   <div class="pw-hero__videos">
     <!-- repeat: hero_videos -->
     <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster-1.jpg" aria-hidden="true">
-      <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-1.mp4" type="video/mp4">
+      <source src="https://propwood.in/beta/wp-content/uploads/2026/12/main-video.mp4" type="video/mp4">
     </video>
-    <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster-2.jpg" aria-hidden="true">
+    <!-- <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster-2.jpg" aria-hidden="true">
       <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-2.mp4" type="video/mp4">
     </video>
     <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster-3.jpg" aria-hidden="true">
       <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-3.mp4" type="video/mp4">
-    </video>
+    </video> -->
     <!-- /repeat -->
   </div>
 
@@ -35,12 +35,51 @@ get_header(); ?>
       <a class="btn pw-btn pw-btn--ghost" href="#work">See our work</a>
     </div>
   </div>
-  
 
-  <button class="pw-hero__pause" type="button" aria-label="Pause background videos">
+
+  <!-- <button class="pw-hero__pause" type="button" aria-label="Pause background videos">
     <svg class="i-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
     <svg class="i-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-  </button>
+  </button> -->
+</section>
+
+
+
+<!-- =====================================================
+     2. ABOUT
+     ACF group: about
+       about_title (text), about_text (textarea)
+       about_stats (repeater) -> number (text), label (text)
+       about_images (gallery, 3 images)
+     ===================================================== -->
+<section class="pw-section pw-about" id="about">
+  <div class="container">
+    <div class="row align-items-center g-4 g-lg-5">
+
+      <div class="col-lg-5">
+        <h2>We are Propwood.</h2>
+        <p class="pw-lead">An exhibitions, events and wedding production company with over 20 years of experience, in India and internationally. We take your idea from concept and design to fabrication and on-site execution.</p>
+
+        <dl class="pw-stats">
+          <!-- repeat: about_stats -->
+          <div><dt>20+</dt><dd>Years of experience</dd></div>
+          <div><dt>1,000+</dt><dd>Clients served</dd></div>
+          <div><dt>70+</dt><dd>Exhibition booths built in India</dd></div>
+          <div><dt>6,000</dt><dd>Sq.ft in-house workshop</dd></div>
+          <!-- /repeat -->
+        </dl>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="pw-collage">
+          <img class="pw-collage__a" src="https://propwood.in/beta/wp-content/uploads/2026/12/about-1.webp" alt="Exhibition stand built by Propwood with warm lighting" loading="lazy">
+          <img class="pw-collage__b" src="https://propwood.in/beta/wp-content/uploads/2026/12/about-2.webp" alt="Food exhibition stand with a feature wall" loading="lazy">
+          <img class="pw-collage__c" src="https://propwood.in/beta/wp-content/uploads/2026/12/about-3.webp" alt="Solar exhibition stand in orange and white" loading="lazy">
+        </div>
+      </div>
+
+    </div>
+  </div>
 </section>
 
 </main>
