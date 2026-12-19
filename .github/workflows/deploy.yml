@@ -12,14 +12,15 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Upload to WordPress
-        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.4
         with:
           server: ${{secrets.FTP_SERVER}}
+          port: 65002
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps            # use "ftp" if your host doesn't support FTPS
-          local-dir: ./
-          server-dir: /public_html/beta/wp-content/themes/propwood-theme/
+          sftp_only: true
+          local_path: './*'
+          remote_path: '/home/u375640731/domains/propwood.in/public_html/beta/wp-content/themes/propwood-theme'
           exclude: |
             **/.git*
             **/.git*/**
