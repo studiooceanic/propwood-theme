@@ -43,7 +43,12 @@ get_header(); ?>
   </button> -->
 
 
-  <div class="pw-clients" aria-label="Brands we have worked with">
+  
+
+</section>
+
+<section>
+    <div class="pw-clients" aria-label="Brands we have worked with">
   <div class="pw-clients__track">
 
     <ul class="pw-clients__list">
@@ -79,10 +84,7 @@ get_header(); ?>
 
   </div>
 </div>
-
 </section>
-
-
 
 <!-- =====================================================
      2. ABOUT
