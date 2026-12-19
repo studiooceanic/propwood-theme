@@ -20,6 +20,7 @@
 
 <body>
 
+
 <!-- =====================================================
      HEADER  (frosted glass navbar, same as the option files)
      In WordPress: header.php, menu via wp_nav_menu()
