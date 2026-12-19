@@ -1,0 +1,185 @@
+/*
+Theme Name: Propwood
+Author: Bharat
+Version: 1.0
+*/
+
+:root {
+  --ivory:   #faf6ef;   /* page background */
+  --white:   #ffffff;
+  --ink:     #1c1815;   /* main text */
+  --muted:   #6f675c;   /* secondary text */
+  --line:    rgba(28, 24, 21, .12);
+
+  --gold:    #b8893c;
+  --gold-lt: #e6c585;
+  --bronze:  #9a5a3a;
+  --plum:    #6b3f55;
+  --dark:    #1c161a;   /* nav, process, footer */
+
+  --gold-grad: linear-gradient(135deg, #e6c585, #b8893c);
+
+  --font-body:    "Manrope", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-heading: "Playfair Display", Georgia, "Times New Roman", serif;
+
+  --radius: 8px;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+
+body {
+  font-family: var(--font-body);
+  font-size: 1.0625rem;           /* 17px */
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--ivory);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+h1, h2, h3 { font-family: var(--font-heading); font-weight: 500; line-height: 1.12; letter-spacing: -.01em; text-wrap: balance; }
+h2 { font-size: clamp(2rem, 4.2vw, 3.25rem); margin-bottom: 1.25rem; }
+h3 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
+
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+/* ---------- 2. Buttons and links ---------- */
+.pw-btn {
+  background: var(--gold-grad);
+  color: var(--ink);
+  font-weight: 600;
+  padding: .85rem 1.9rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  letter-spacing: .01em;
+  transition: filter .25s, background .25s, border-color .25s;
+}
+.pw-btn:hover, .pw-btn:focus { color: var(--ink); filter: brightness(1.08); }
+.pw-btn--sm { padding: .5rem 1.25rem; font-size: .95rem; }
+.pw-btn--ghost {
+  background: rgba(255, 255, 255, .08);
+  color: #fff;
+  border-color: rgba(255, 255, 255, .55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.pw-btn--ghost:hover, .pw-btn--ghost:focus { color: #fff; background: rgba(255, 255, 255, .2); filter: none; }
+
+.pw-link {
+  display: inline-block;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 2px solid var(--gold);
+  transition: color .2s;
+}
+.pw-link:hover { color: var(--bronze); }
+
+/* ---------- 3. Header / frosted navbar ---------- */
+.pw-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding-top: 16px;
+  pointer-events: none;           /* only the pill itself is clickable */
+}
+.pw-nav {
+  pointer-events: auto;
+  padding: 10px 24px;
+  border-radius: 16px;
+  background: rgba(28, 22, 26, .78);
+  border: 1px solid rgba(255, 255, 255, .18);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+.pw-nav .navbar-brand { padding: 0; }
+.pw-nav .navbar-brand img { height: 46px; width: auto; }
+.pw-nav .nav-link {
+  color: #fff;
+  font-weight: 600;
+  font-size: .95rem;
+  padding: .5rem .9rem;
+  transition: color .2s;
+}
+.pw-nav .nav-link:hover, .pw-nav .nav-link:focus { color: var(--gold-lt); }
+.pw-nav .navbar-toggler { border-color: rgba(255, 255, 255, .35); }
+.pw-nav .navbar-toggler-icon { filter: invert(1); }
+@media (max-width: 991.98px) {
+  .pw-nav .navbar-collapse { padding: 12px 0 8px; }
+  .pw-nav .pw-btn { margin-top: 8px; }
+}
+
+/* ---------- 4. Hero (video wall) ---------- */
+.pw-hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: flex-end;
+  padding: 140px 0 clamp(56px, 8vw, 110px);
+  color: #fff;
+  background: #000;
+  overflow: hidden;
+}
+.pw-hero__videos {
+  position: absolute; inset: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;                        /* thin divider between clips */
+}
+.pw-hero__videos video { width: 100%; height: 100%; object-fit: cover; }
+.pw-hero::after {                  /* dark gradient so text stays readable */
+  content: "";
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(20, 14, 16, .55) 0%, rgba(20, 14, 16, .1) 35%, rgba(20, 14, 16, .85) 100%);
+}
+.pw-hero__content { position: relative; z-index: 2; }
+.pw-hero h1 { font-size: clamp(2.4rem, 5vw, 4.5rem); max-width: 17ch; margin-bottom: 1rem; }
+.pw-hero__lead { font-size: clamp(1.05rem, 1.6vw, 1.35rem); max-width: 36ch; margin-bottom: 1.75rem; opacity: .95; }
+
+.pw-hero__pause {
+  position: absolute; right: 24px; bottom: 24px; z-index: 3;
+  width: 44px; height: 44px;
+  display: grid; place-items: center;
+  color: #fff;
+  background: rgba(255, 255, 255, .1);
+  border: 1px solid rgba(255, 255, 255, .5);
+  border-radius: 50%;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  cursor: pointer;
+}
+.pw-hero__pause .i-play { display: none; }
+.pw-hero__pause.is-paused .i-play { display: block; }
+.pw-hero__pause.is-paused .i-pause { display: none; }
+
+@media (max-width: 991.98px) {     /* tablet: 2 clips */
+  .pw-hero__videos { grid-template-columns: repeat(2, 1fr); }
+  .pw-hero__videos video:nth-child(3) { display: none; }
+}
+@media (max-width: 575.98px) {     /* phone: 1 clip */
+  .pw-hero__videos { grid-template-columns: 1fr; }
+  .pw-hero__videos video:nth-child(n+2) { display: none; }
+}
+
+
+
+/* ============ Footer css ================ */
+
+/* ---------- 14. Footer ---------- */
+.pw-footer { background: #151014; color: rgba(255, 255, 255, .72); padding: 72px 0 28px; font-size: .97rem; }
+.pw-footer h4 { font-family: var(--font-body); font-weight: 700; font-size: 1rem; color: #fff; margin-bottom: 1rem; }
+.pw-footer a { color: rgba(255, 255, 255, .72); text-decoration: none; transition: color .2s; }
+.pw-footer a:hover { color: var(--gold-lt); }
+.pw-footer li { margin-bottom: .4rem; }
+.pw-footer address { line-height: 1.8; margin: 0; }
+.pw-social { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 1.25rem; }
+.pw-footer__copy { margin: 48px 0 0; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .12); font-size: .9rem; }
+
+/* ---------- 15. Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pw-work img { transition: none; }
+  .pw-work:hover img { transform: none; }
+}

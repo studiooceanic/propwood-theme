@@ -1,58 +1,47 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Propwood | Exhibition stands, events and weddings</title>
-  <meta name="description" content="Propwood Productions designs, builds and delivers exhibition stands, events and weddings in India and Europe. Get a free 3D design and quote.">
+<?php
+/*
+Template Name: Home Page
+*/
+get_header(); ?>
 
-  <!-- Fonts: Manrope (body) + Playfair Display (headings) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-
-  <!-- Bootstrap 5 -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Our styles (all custom CSS lives in this one file) -->
-  <link href="css/style.css" rel="stylesheet">
-</head>
-
-<body>
-
-
-<!-- =====================================================
-     HEADER  (frosted glass navbar, same as the option files)
-     In WordPress: header.php, menu via wp_nav_menu()
+<main> 
+   <!-- =====================================================
+     1. HERO  (video background)
+     ACF group: hero
+       hero_videos (repeater, max 3) -> video (file, mp4), poster (image)
+       hero_headline (text), hero_text (textarea)
+       hero_button_1 (link), hero_button_2 (link)
      ===================================================== -->
-<header class="pw-header">
-  <div class="container">
-    <nav class="navbar navbar-expand-lg pw-nav" aria-label="Main">
-      <a class="navbar-brand" href="#home" aria-label="Propwood home">
-        <img src="assets/img/logo.png" alt="Propwood: exhibitions, events and weddings" width="78" height="46">
-      </a>
-
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
-              aria-controls="mainMenu" aria-expanded="false" aria-label="Open menu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <div class="collapse navbar-collapse" id="mainMenu">
-        <ul class="navbar-nav mx-auto">
-          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">About us</a></li>
-          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-          <li class="nav-item"><a class="nav-link" href="#work">Our work</a></li>
-          <li class="nav-item"><a class="nav-link" href="#global">Global</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact us</a></li>
-        </ul>
-        <a class="btn pw-btn pw-btn--sm" href="#contact">Free 3D design</a>
-      </div>
-    </nav>
+<section class="pw-hero" id="home">
+  <div class="pw-hero__videos">
+    <!-- repeat: hero_videos -->
+    <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster-1.jpg" aria-hidden="true">
+      <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-1.mp4" type="video/mp4">
+    </video>
+    <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster-2.jpg" aria-hidden="true">
+      <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-2.mp4" type="video/mp4">
+    </video>
+    <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster-3.jpg" aria-hidden="true">
+      <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-3.mp4" type="video/mp4">
+    </video>
+    <!-- /repeat -->
   </div>
-</header>
- 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/main.js"></script>
-</body>
-</html>
+
+  <div class="container pw-hero__content">
+    <h1>Exhibition stands, events and weddings.</h1>
+    <p class="pw-hero__lead">Designed, built and delivered by one team, from our own workshop.</p>
+    <div class="d-flex flex-wrap gap-3">
+      <a class="btn pw-btn" href="#contact">Get a free 3D design</a>
+      <a class="btn pw-btn pw-btn--ghost" href="#work">See our work</a>
+    </div>
+  </div>
+
+  <button class="pw-hero__pause" type="button" aria-label="Pause background videos">
+    <svg class="i-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+    <svg class="i-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+  </button>
+</section>
+
+</main>
+
+<?php get_footer(); ?>
