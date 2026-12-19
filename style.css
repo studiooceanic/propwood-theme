@@ -19,7 +19,8 @@ Version: 1.0
 
   --gold-grad: linear-gradient(135deg, #e6c585, #b8893c);
 
-  --font-body:    "Manrope", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  /* --font-body:    "Manrope", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; */
+  --font-body:    "Noto Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
   --font-heading: "Playfair Display", Georgia, "Times New Roman", serif;
 
   --radius: 8px;
@@ -102,9 +103,11 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
   font-size: .95rem;
   padding: .5rem .9rem;
   transition: color .2s;
+  letter-spacing: 1.5px;
 }
 
 /* ============================================ */
+.navbar-expand-lg .navbar-nav{gap: 14px;}
 /* Smooth change between floating pill and full-width bar */
 .pw-header { transition: padding-top .35s ease; }
 .pw-header .container { transition: max-width .35s ease, padding .35s ease; }
@@ -207,3 +210,25 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
   .pw-work img { transition: none; }
   .pw-work:hover img { transform: none; }
 }
+
+/* ---------- 5. Shared section spacing ---------- */
+.pw-section { padding: clamp(72px, 9vw, 128px) 0; }
+.pw-section--white { background: var(--white); }
+.pw-section__title { margin-bottom: clamp(40px, 5vw, 72px); }
+.pw-section__title-row { margin-bottom: clamp(28px, 4vw, 48px); }
+.pw-lead { font-size: 1.2rem; color: var(--muted); max-width: 52ch; }
+.pw-rounded { border-radius: var(--radius); width: 100%; }
+
+/* ---------- 6. About ---------- */
+.pw-about h2 { color: var(--bronze); font-size: clamp(2.5rem, 5vw, 4rem); }
+.pw-stats {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 220px)); justify-content: start; gap: 24px clamp(20px, 3vw, 40px);
+  margin: 2rem 0 0; padding-top: 1.75rem;
+  border-top: 1px solid var(--line);
+}
+.pw-stats dt { font-family: var(--font-heading); font-weight: 500; font-size: clamp(2rem, 3.4vw, 2.75rem); color: var(--bronze); line-height: 1.1; }
+.pw-stats dd { margin: 4px 0 0; font-size: .9rem; line-height: 1.4; color: var(--muted); }
+
+.pw-collage { display: grid; grid-template-columns: 1.15fr .85fr; grid-template-rows: 1fr 1fr; gap: 14px; aspect-ratio: 1.15 / 1; }
+.pw-collage img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); }
+.pw-collage__a { grid-row: 1 / 3; }
