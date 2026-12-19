@@ -41,6 +41,45 @@ get_header(); ?>
     <svg class="i-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
     <svg class="i-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
   </button> -->
+
+
+  <div class="pw-clients" aria-label="Brands we have worked with">
+  <div class="pw-clients__track">
+
+    <ul class="pw-clients__list">
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-1.webp" alt="LG"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-2.webp" alt="DuPont"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-3.webp" alt="Brother"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-4.webp" alt="Axitec"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-5.webp" alt="Kerry"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-6.webp" alt="Da Vinci Gourmet"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-7.webp" alt="Rezlive"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-8.webp" alt="Gautam Solar"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-9.webp" alt="Woodland"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-10.webp" alt="LEAP"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-1.webp" alt="etrav"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-2.webp" alt="Farmley"></li>
+    </ul>
+
+    <!-- same list again, so the loop has no gap -->
+    <ul class="pw-clients__list" aria-hidden="true">
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-1.webp" alt="LG"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-2.webp" alt="DuPont"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-3.webp" alt="Brother"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-4.webp" alt="Axitec"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-5.webp" alt="Kerry"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-6.webp" alt="Da Vinci Gourmet"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-7.webp" alt="Rezlive"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-8.webp" alt="Gautam Solar"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-9.webp" alt="Woodland"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-10.webp" alt="LEAP"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-1.webp" alt="etrav"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-2.webp" alt="Farmley"></li>
+    </ul>
+
+  </div>
+</div>
+
 </section>
 
 
