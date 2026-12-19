@@ -35,6 +35,7 @@ get_header(); ?>
       <a class="btn pw-btn pw-btn--ghost" href="#work">See our work</a>
     </div>
   </div>
+  
 
   <button class="pw-hero__pause" type="button" aria-label="Pause background videos">
     <svg class="i-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
