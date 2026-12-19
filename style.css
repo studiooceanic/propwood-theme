@@ -144,6 +144,7 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
   object-fit: contain;
   /* filter: brightness(0) invert(1);        */
   opacity: .85;
+  
 }
 @media (max-width: 575.98px) {
   .pw-clients .swiper-slide img { height: 24px; }
