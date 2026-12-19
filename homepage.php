@@ -61,9 +61,7 @@ get_header(); ?>
       <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-7.webp" alt="Rezlive"></li>
       <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-8.webp" alt="Gautam Solar"></li>
       <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-9.webp" alt="Woodland"></li>
-      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-10.webp" alt="LEAP"></li>
-      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-1.webp" alt="etrav"></li>
-      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-2.webp" alt="Farmley"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-10.webp" alt="LEAP"></li> 
     </ul>
 
     <!-- same list again, so the loop has no gap -->
@@ -77,9 +75,7 @@ get_header(); ?>
       <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-7.webp" alt="Rezlive"></li>
       <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-8.webp" alt="Gautam Solar"></li>
       <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-9.webp" alt="Woodland"></li>
-      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-10.webp" alt="LEAP"></li>
-      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-1.webp" alt="etrav"></li>
-      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-2.webp" alt="Farmley"></li>
+      <li><img src="https://propwood.in/beta/wp-content/uploads/2026/12/client-10.webp" alt="LEAP"></li> 
     </ul>
 
   </div>
