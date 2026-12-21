@@ -334,7 +334,7 @@ get_header(); ?>
 <section class="why-choose-section">
   <div class="container">
     <div class="main-title">
-      <h2 class="text-center why-choose-title">Why brands choose us</h2>
+      <h2 class="text-center why-choose-title">Why brands <span>choose us </span></h2>
       <p>Plan your next exhibition, event or wedding with a team that designs, fabricates and installs everything under one roof. Every detail is crafted in our own workshop, blending professional precision with over 20 years of hands-on experience.</p>
     </div>
     
@@ -437,7 +437,7 @@ get_header(); ?>
   <div class="container">
     <div class="main-title">
         <h2 class="text-center pw-videos__title">Step inside.</h2>
-    <p class="pw-lead text-center mx-auto pw-videos__lead">Walk through stands we have built, straight from the show floor.</p>
+    <p class=" text-center mx-auto  ">Walk through stands we have built, straight from the show floor.</p>
 
     </div>
     
@@ -624,7 +624,7 @@ get_header(); ?>
 <section class="pw-section pw-section--white pw-global" id="global">
   <div class="container">
     <div class="main-title">
-        <h2 class="text-center">Our presence across India, Europe and Dubai</h2>
+        <h2 class="text-center">Our presence across <span>India, Europe and Dubai </span></h2>
     <p class="pw-lead text-center mx-auto pw-global__lead">One team, nine locations. We build stands where your show is, and run them from our hubs in Delhi NCR and Frankfurt.</p>
 
     </div>
@@ -678,6 +678,157 @@ get_header(); ?>
     </div>
 
     <p class="pw-global__address text-center"><strong>Frankfurt production unit:</strong> LTS GmbH, Voltastr. 7, 63128 Dietzenbach, Germany</p>
+  </div>
+</section>
+
+
+
+
+<!-- =========================== -->
+<!-- =========================== -->
+<!-- =========================== -->
+<!-- =========================== -->
+ <section class="pw-section pw-glance" id="glance">
+  <div class="container">
+    <div class="main-title">
+    <h2 class="text-center pw-glance__title">Selected stands <span>at a glance.</span></h2>
+    </div>
+
+    <div class="pw-glance__list">
+
+      <!-- repeat: one row per stand. --w = size ÷ biggest size × 100 -->
+      <div class="row align-items-center gx-4 pw-bar" style="--w:100%; --i:0">
+        <div class="col-md-4">
+          <h3>Gautam Solar</h3>
+          <span>REI Expo</span>
+        </div>
+        <div class="col-md-6"><div class="pw-bar__track"><i class="pw-bar__fill"></i></div></div>
+        <div class="col-md-2 pw-bar__val"><b data-count="228">228</b> sqm</div>
+      </div>
+
+      <div class="row align-items-center gx-4 pw-bar" style="--w:63.2%; --i:1">
+        <div class="col-md-4">
+          <h3>LEAP India</h3>
+          <span>Bharat Mobility Global Expo</span>
+        </div>
+        <div class="col-md-6"><div class="pw-bar__track"><i class="pw-bar__fill"></i></div></div>
+        <div class="col-md-2 pw-bar__val"><b data-count="144">144</b> sqm</div>
+      </div>
+
+      <div class="row align-items-center gx-4 pw-bar" style="--w:52.6%; --i:2">
+        <div class="col-md-4">
+          <h3>Kerry Ingredients</h3>
+          <span>AAHAR</span>
+        </div>
+        <div class="col-md-6"><div class="pw-bar__track"><i class="pw-bar__fill"></i></div></div>
+        <div class="col-md-2 pw-bar__val"><b data-count="120">120</b> sqm</div>
+      </div>
+
+      <div class="row align-items-center gx-4 pw-bar" style="--w:31.6%; --i:3">
+        <div class="col-md-4">
+          <h3>Smartgrid Analytics</h3>
+          <span>REI Expo</span>
+        </div>
+        <div class="col-md-6"><div class="pw-bar__track"><i class="pw-bar__fill"></i></div></div>
+        <div class="col-md-2 pw-bar__val"><b data-count="72">72</b> sqm</div>
+      </div>
+
+      <div class="row align-items-center gx-4 pw-bar" style="--w:26.3%; --i:4">
+        <div class="col-md-4">
+          <h3>Da Vinci Gourmet</h3>
+          <span>AAHAR</span>
+        </div>
+        <div class="col-md-6"><div class="pw-bar__track"><i class="pw-bar__fill"></i></div></div>
+        <div class="col-md-2 pw-bar__val"><b data-count="60">60</b> sqm</div>
+      </div>
+      <!-- /repeat -->
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="pw-section pw-contact" id="contact">
+  <div class="container">
+    <div class="main-title">
+      <h2 class="text-center pw-contact__title">Let’s build your <span>next stand.</span></h2>
+    <p class=" text-center mx-auto  ">Tell us about your show, stand size and dates. We will reply with a free 3D design and quote.</p>
+
+    </div>
+    
+    <div class="row g-0 pw-contact__wrap">
+
+      <!-- LEFT: form -->
+      <div class="col-lg-7">
+        <form class="pw-form" action="#" method="post">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <label for="cf-name">Full name</label>
+              <input id="cf-name" name="name" type="text" required autocomplete="name">
+            </div>
+            <div class="col-md-6">
+              <label for="cf-phone">Phone</label>
+              <input id="cf-phone" name="phone" type="tel" required autocomplete="tel">
+            </div>
+            <div class="col-md-6">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" required autocomplete="email">
+            </div>
+            <div class="col-md-6">
+              <label for="cf-type">I am interested in</label>
+              <select id="cf-type" name="service">
+                <option>Exhibition stand</option>
+                <option>International exhibition</option>
+                <option>Event</option>
+                <option>Wedding</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label for="cf-msg">Tell us about your project</label>
+              <textarea id="cf-msg" name="message" rows="4" placeholder="Show name, stand size, dates"></textarea>
+            </div>
+            <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+              <button class="btn pw-btn" type="submit">Request free 3D design</button>
+              <small class="pw-form__note">We reply within one working day.</small>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- RIGHT: offices -->
+      <div class="col-lg-5">
+        <aside class="pw-offices">
+
+          <div class="pw-office">
+            <h3>Noida <small>Head office</small></h3>
+            <address>NX One Tech Zone - 4, 3rd Floor, Unit No - 301, Greater Noida West, Uttar Pradesh</address>
+            <a href="tel:+919819159957">+91 98191 59957</a>
+            <a href="mailto:marketing@propwood.in">marketing@propwood.in</a>
+          </div>
+
+          <div class="pw-office">
+            <h3>Mumbai</h3>
+            <address>B-213, 2nd Floor, Crystal Plaza, Andheri (W), Mumbai 400053</address>
+            <a href="tel:+919311847224">+91 93118 47224</a>
+            <a href="mailto:propwoodmumbai@gmail.com">propwoodmumbai@gmail.com</a>
+          </div>
+
+          <div class="pw-office">
+            <h3>Frankfurt <small>Germany</small></h3>
+            <address>LTS GmbH, Voltastr. 7, 63128 Dietzenbach</address>
+            <a href="mailto:info@propwood.in">info@propwood.in</a>
+          </div>
+
+          <a class="pw-offices__wa" href="https://api.whatsapp.com/send/?phone=9372604624" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </aside>
+      </div>
+
+    </div>
   </div>
 </section>
 

@@ -143,3 +143,43 @@
       video.addEventListener('ended', function () { video.currentTime = 0; setPlaying(card, false); });
     });
   }
+
+
+
+
+  // Stands at a glance: bars grow and numbers count up when scrolled into view
+  var bars = document.querySelectorAll('.pw-bar');
+  if (bars.length) {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var countUp = function (el, delay) {
+      var end = parseInt(el.getAttribute('data-count'), 10);
+      var start = null, duration = 1400;
+      var step = function (ts) {
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / duration, 1);
+        var eased = 1 - Math.pow(1 - p, 3);             // slows at the end
+        el.textContent = Math.round(end * eased);
+        if (p < 1) requestAnimationFrame(step);
+      };
+      el.textContent = '0';
+      setTimeout(function () { requestAnimationFrame(step); }, delay);
+    };
+
+    var barObserver = new IntersectionObserver(function (entries, obs) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var row = entry.target;
+        row.classList.add('is-in');
+        var num = row.querySelector('[data-count]');
+        var i = parseInt(getComputedStyle(row).getPropertyValue('--i'), 10) || 0;
+        if (num && !reduce) countUp(num, i * 120);
+        obs.unobserve(row);                             // play once
+      });
+    }, { threshold: 0.4 });
+
+    bars.forEach(function (row) {
+      if (reduce) { row.classList.add('is-in'); return; }
+      barObserver.observe(row);
+    });
+  }
