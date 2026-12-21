@@ -554,14 +554,7 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
 }
 .pw-office a:hover { color: var(--gold-lt); }
 
-.pw-offices__wa {
-  display: inline-block;
-  color: var(--gold-lt);
-  font-weight: 600;
-  text-decoration: none;
-  border-bottom: 1px solid currentColor;
-  padding-bottom: 2px;
-}
+.pw-offices__wa { display: inline-block;color: var(--gold-lt);font-weight: 600;text-decoration: none;border-bottom: 1px solid currentColor;padding-bottom: 2px;}
 .pw-offices__wa:hover { color: #fff; }
 
 /* phones */
