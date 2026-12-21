@@ -11,6 +11,19 @@
     onScroll();
   }
 
+  var aboutGallery = document.querySelector('.pw-about__swiper');
+  if (aboutGallery && typeof Swiper !== 'undefined') {
+    new Swiper(aboutGallery, {
+      slidesPerView: 1,
+      loop: true,
+      speed: 800,
+      autoplay: {
+        delay: 3500,
+        disableOnInteraction: false
+      }
+    });
+  }
+
   // Client logos: two Swiper rows in opposite directions
   function logoRow(selector, reverse) {
     var el = document.querySelector(selector);
@@ -76,4 +89,57 @@
     window.addEventListener('load', layoutTimeline);    // after images have loaded
     if ('ResizeObserver' in window) new ResizeObserver(layoutTimeline).observe(timeline);
     layoutTimeline();
+  }
+
+
+
+
+// =======================
+// =======================
+  // Video swiper
+  var vSwiperEl = document.querySelector('.pw-vswiper');
+  if (vSwiperEl && typeof Swiper !== 'undefined') {
+
+    new Swiper(vSwiperEl, {
+      slidesPerView: 1.4,
+      spaceBetween: 18,
+      grabCursor: true,
+      freeMode: { enabled: true, sticky: false },     // smooth drag scroll
+      scrollbar: { el: '.pw-vswiper__bar', draggable: true },
+      navigation: { nextEl: '.pw-vnext', prevEl: '.pw-vprev' },
+      breakpoints: {
+        576:  { slidesPerView: 2.4, spaceBetween: 22 },
+        992:  { slidesPerView: 3.4, spaceBetween: 26 },
+        1200: { slidesPerView: 4, spaceBetween: 28, freeMode: false }
+      }
+    });
+
+    var cards = vSwiperEl.querySelectorAll('.pw-vcard');
+
+    function setPlaying(card, playing) {
+      card.classList.toggle('is-playing', playing);
+      card.querySelector('.pw-vcard__btn').setAttribute('aria-label', playing ? 'Pause video' : 'Play video');
+    }
+
+    cards.forEach(function (card) {
+      var video = card.querySelector('video');
+      var media = card.querySelector('.pw-vcard__media');
+
+      function toggle() {
+        if (video.paused) {
+          cards.forEach(function (other) {            // only one video plays at a time
+            var v = other.querySelector('video');
+            if (other !== card && !v.paused) { v.pause(); }
+          });
+          video.play();
+        } else {
+          video.pause();
+        }
+      }
+
+      media.addEventListener('click', toggle);        // click the video or the button
+      video.addEventListener('play',  function () { setPlaying(card, true); });
+      video.addEventListener('pause', function () { setPlaying(card, false); });
+      video.addEventListener('ended', function () { video.currentTime = 0; setPlaying(card, false); });
+    });
   }

@@ -128,19 +128,20 @@ get_header(); ?>
       </div>
 
       <div class="col-lg-7">
-        <div class="pw-collage">
-           <figure class="pw-frame pw-collage__a">
-          <img class="pw-collage__a" src="https://propwood.in/beta/wp-content/uploads/2026/12/about-1.webp" alt="Exhibition stand built by Propwood with warm lighting" loading="lazy">
-
-           </figure>
-            <!-- <figure class="pw-frame pw-collage__a">
-          <img class="pw-collage__b" src="https://propwood.in/beta/wp-content/uploads/2026/12/about-2.webp" alt="Food exhibition stand with a feature wall" loading="lazy">
-
-            </figure>
-             <figure class="pw-frame pw-collage__a">
-          <img class="pw-collage__c" src="https://propwood.in/beta/wp-content/uploads/2026/12/about-3.webp" alt="Solar exhibition stand in orange and white" loading="lazy">
-
-             </figure> -->
+        <div class="pw-about__collage-frame">
+          <div class="pw-collage pw-about__swiper swiper" aria-label="About Propwood gallery">
+            <div class="swiper-wrapper">
+              <figure class="pw-frame pw-collage__a swiper-slide">
+                <img class="pw-collage__a" src="https://propwood.in/beta/wp-content/uploads/2026/12/about-1.webp" alt="Exhibition stand built by Propwood with warm lighting" loading="lazy">
+              </figure>
+              <figure class="pw-frame pw-collage__a swiper-slide">
+                <img class="pw-collage__b" src="https://propwood.in/beta/wp-content/uploads/2026/12/about-1.webp" alt="Food exhibition stand with a feature wall" loading="lazy">
+              </figure>
+              <figure class="pw-frame pw-collage__a swiper-slide">
+                <img class="pw-collage__c" src="https://propwood.in/beta/wp-content/uploads/2026/12/about-1.webp" alt="Solar exhibition stand in orange and white" loading="lazy">
+              </figure>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -266,6 +267,417 @@ get_header(); ?>
 
     </div>
 
+  </div>
+</section>
+
+
+
+<!-- =====================================================
+     5. OUR WORK
+     ACF repeater: works -> image, client (text), show (text), link
+     ===================================================== -->
+<section class="pw-section  " id="work">
+  <div class="container">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 pw-section__title-row">
+      <h2 class="mb-0">Selected work</h2>
+      <a class="pw-link" href="#contact">Start your project</a>
+    </div>
+
+    <div class="row g-3"> 
+      <div class="col-md-7">
+        <a class="pw-work" href="#contact">
+          <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-leap.webp" alt="LEAP India stand" loading="lazy">
+          <span class="pw-work__text"><strong>LEAP India</strong><small>Bharat Mobility Global Expo</small></span>
+        </a>
+      </div>
+      <div class="col-md-5">
+        <a class="pw-work" href="#contact">
+          <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-gautam.webp" alt="Gautam Solar stand" loading="lazy">
+          <span class="pw-work__text"><strong>Gautam Solar</strong><small>REI Expo · 228 sqm</small></span>
+        </a>
+      </div>
+      <div class="col-md-5">
+        <a class="pw-work" href="#contact">
+          <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-kerry.webp" alt="Kerry Ingredients stand" loading="lazy">
+          <span class="pw-work__text"><strong>Kerry Ingredients</strong><small>AAHAR · 120 sqm</small></span>
+        </a>
+      </div>
+      <div class="col-md-7">
+        <a class="pw-work" href="#contact">
+          <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-kehem.webp" alt="Kehems Technologies stand" loading="lazy">
+          <span class="pw-work__text"><strong>Kehems Technologies</strong><small>ACREX India</small></span>
+        </a>
+      </div>
+      <div class="col-md-7">
+        <a class="pw-work" href="#contact">
+          <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-davinci.webp" alt="Da Vinci Gourmet stand" loading="lazy">
+          <span class="pw-work__text"><strong>Da Vinci Gourmet</strong><small>AAHAR · 60 sqm</small></span>
+        </a>
+      </div>
+      <div class="col-md-5">
+        <a class="pw-work" href="#contact">
+          <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-etrav.webp" alt="etrav stand" loading="lazy">
+          <span class="pw-work__text"><strong>etrav and Eagle Crest</strong><small>SATTE India · 108 sqm</small></span>
+        </a>
+      </div>
+      <!-- /repeat -->
+    </div>
+  </div>
+</section>
+
+
+
+ 
+
+<!--================== Section Why choose us =======================-->
+
+<section class="why-choose-section">
+  <div class="container">
+    <div class="main-title">
+      <h2 class="text-center why-choose-title">Why brands choose us</h2>
+      <p>Plan your next exhibition, event or wedding with a team that designs, fabricates and installs everything under one roof. Every detail is crafted in our own workshop, blending professional precision with over 20 years of hands-on experience.</p>
+    </div>
+    
+    <div class="accordion-cards-container">
+      <!-- Card 01 -->
+      <div class="why-card card-dark">
+        <div class="why-card-num">01</div>
+        <div class="why-card-content">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3 21V9l6 4V9l6 4V6l6 3v12H3Z"></path>
+              <path d="M7 17h2m3 0h2m3 0h2"></path>
+            </svg>
+          </div>
+          <h3 class="why-card-heading">In-house workshop</h3>
+          <p class="why-card-desc">
+            A 6,000 sq.ft workshop where our own team fabricates every stand.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 02 -->
+      <div class="why-card card-sand">
+        <div class="why-card-num">02</div>
+        <div class="why-card-content">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"></path>
+              <path d="m4.3 7.7 7.7 4.4 7.7-4.4M12 12v9"></path>
+            </svg>
+          </div>
+          <h3 class="why-card-heading">Free 3D design</h3>
+          <p class="why-card-desc">
+            See your stand in 3D, with a quote, before a single panel is built.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 03 -->
+      <div class="why-card card-light">
+        <div class="why-card-num">03</div>
+        <div class="why-card-content">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 7v5l3 2"></path>
+            </svg>
+          </div>
+          <h3 class="why-card-heading">20+ years of experience</h3>
+          <p class="why-card-desc">
+            Over two decades of exhibitions, with 1,000+ clients served.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 04 -->
+      <div class="why-card card-accent">
+        <div class="why-card-num">04</div>
+        <div class="why-card-content">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path>
+            </svg>
+          </div>
+          <h3 class="why-card-heading">India and Europe</h3>
+          <p class="why-card-desc">
+            Stands across India, backed by a production unit in Frankfurt.
+          </p>
+        </div>
+      </div>
+
+      <!-- Card 05 -->
+      <div class="why-card card-light">
+        <div class="why-card-num">05</div>
+        <div class="why-card-content">
+          <div class="why-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M4 13v-2a8 8 0 0 1 16 0v2"></path>
+              <path d="M4 13h3v6H6a2 2 0 0 1-2-2v-4Zm16 0h-3v6h1a2 2 0 0 0 2-2v-4ZM9 20h6"></path>
+            </svg>
+          </div>
+          <!--  -->
+          <h3 class="why-card-heading">Dedicated project support</h3>
+          <p class="why-card-desc">
+            One accountable team from first brief to final handover.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+
+
+
+
+
+<section class="pw-section pw-videos" id="videos">
+  <div class="container">
+    <div class="main-title">
+        <h2 class="text-center pw-videos__title">Step inside.</h2>
+    <p class="pw-lead text-center mx-auto pw-videos__lead">Walk through stands we have built, straight from the show floor.</p>
+
+    </div>
+    
+    <div class="swiper pw-vswiper">
+      <div class="swiper-wrapper">
+
+        <!-- repeat this slide for every video -->
+        <div class="swiper-slide">
+          <figure class="pw-vcard">
+            <div class="pw-vcard__media">
+              <video playsinline preload="metadata">
+                <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-1-1.mp4" type="video/mp4">
+              </video>
+              <button class="pw-vcard__btn" type="button" aria-label="Play video">
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+              </button>
+            </div>
+            <figcaption>
+              <strong>Kerry Ingredients</strong>
+              <span>AAHAR · 120 sqm</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-vcard">
+            <div class="pw-vcard__media">
+              <video playsinline preload="metadata">
+                <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-2-1.mp4" type="video/mp4">
+              </video>
+              <button class="pw-vcard__btn" type="button" aria-label="Play video">
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+              </button>
+            </div>
+            <figcaption>
+              <strong>Da Vinci Gourmet</strong>
+              <span>AAHAR · 60 sqm</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-vcard">
+            <div class="pw-vcard__media">
+              <video playsinline preload="metadata">
+                <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-1-1.mp4" type="video/mp4">
+              </video>
+              <button class="pw-vcard__btn" type="button" aria-label="Play video">
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+              </button>
+            </div>
+            <figcaption>
+              <strong>Kerry Ingredients</strong>
+              <span>AAHAR · 120 sqm</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-vcard">
+            <div class="pw-vcard__media">
+              <video playsinline preload="metadata">
+                <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-2-1.mp4" type="video/mp4">
+              </video>
+              <button class="pw-vcard__btn" type="button" aria-label="Play video">
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+              </button>
+            </div>
+            <figcaption>
+              <strong>Da Vinci Gourmet</strong>
+              <span>AAHAR · 60 sqm</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-vcard">
+            <div class="pw-vcard__media">
+              <video playsinline preload="metadata">
+                <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-1-1.mp4" type="video/mp4">
+              </video>
+              <button class="pw-vcard__btn" type="button" aria-label="Play video">
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+              </button>
+            </div>
+            <figcaption>
+              <strong>Kerry Ingredients</strong>
+              <span>AAHAR · 120 sqm</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-vcard">
+            <div class="pw-vcard__media">
+              <video playsinline preload="metadata">
+                <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-2-1.mp4" type="video/mp4">
+              </video>
+              <button class="pw-vcard__btn" type="button" aria-label="Play video">
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+              </button>
+            </div>
+            <figcaption>
+              <strong>Da Vinci Gourmet</strong>
+              <span>AAHAR · 60 sqm</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-vcard">
+            <div class="pw-vcard__media">
+              <video playsinline preload="metadata">
+                <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-1-1.mp4" type="video/mp4">
+              </video>
+              <button class="pw-vcard__btn" type="button" aria-label="Play video">
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+              </button>
+            </div>
+            <figcaption>
+              <strong>Kerry Ingredients</strong>
+              <span>AAHAR · 120 sqm</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-vcard">
+            <div class="pw-vcard__media">
+              <video playsinline preload="metadata">
+                <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-2-1.mp4" type="video/mp4">
+              </video>
+              <button class="pw-vcard__btn" type="button" aria-label="Play video">
+                <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+              </button>
+            </div>
+            <figcaption>
+              <strong>Da Vinci Gourmet</strong>
+              <span>AAHAR · 60 sqm</span>
+            </figcaption>
+          </figure>
+        </div>
+        <!-- /repeat -->
+
+      </div>
+
+      <!-- <div class="swiper-scrollbar pw-vswiper__bar"></div> -->
+    </div>
+
+    <div class="pw-vnav">
+      <button class="pw-vnav__btn pw-vprev" type="button" aria-label="Previous videos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="pw-vnav__btn pw-vnext" type="button" aria-label="Next videos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ==================================== -->
+<!-- ==================================== -->
+<!-- ==================================== -->
+ <!-- =====================================================
+     7. GLOBAL PRESENCE  (dotted world map)
+     ACF group: global
+       global_title (text), global_text (textarea)
+       global_stats (repeater) -> number, label
+       global_locations (repeater) -> name, country, type (hub / office), left_percent, top_percent
+     The map picture is assets/img/world-dots.svg. Each pin is placed with
+     left/top percentages (inline style), so a new pin only needs two numbers.
+     ===================================================== -->
+<section class="pw-section pw-section--white pw-global" id="global">
+  <div class="container">
+    <div class="main-title">
+        <h2 class="text-center">Our presence across India, Europe and Dubai</h2>
+    <p class="pw-lead text-center mx-auto pw-global__lead">One team, nine locations. We build stands where your show is, and run them from our hubs in Delhi NCR and Frankfurt.</p>
+
+    </div>
+    
+    <div class="pw-map">
+      <img src="https://propwood.in/beta/wp-content/themes/propwood-theme/assets/img/world-dots.svg" alt="" width="1000" height="394" loading="lazy">
+
+      <ul class="pw-map__pins">
+        <!-- repeat: global_locations   (left / top are percentages of the map) -->
+        <li class="pw-pin pw-pin--hub pw-pin--label pw-pin--right" style="left:70.46%;top:37.49%" tabindex="0"><span>Delhi NCR · Head office</span></li>
+        <li class="pw-pin" style="left:69.22%;top:44.44%" tabindex="0"><span>Mumbai</span></li>
+        <li class="pw-pin" style="left:70.83%;top:45.67%" tabindex="0"><span>Hyderabad</span></li>
+        <li class="pw-pin" style="left:70.57%;top:48.89%" tabindex="0"><span>Bangalore</span></li>
+        <li class="pw-pin" style="left:71.34%;top:48.81%" tabindex="0"><span>Chennai</span></li>
+
+        <li class="pw-pin pw-pin--hub pw-pin--label pw-pin--left" style="left:50.77%;top:21.8%" tabindex="0"><span>Frankfurt · Production unit</span></li>
+        <li class="pw-pin" style="left:50.92%;top:25.19%" tabindex="0"><span>Milan</span></li>
+        <li class="pw-pin" style="left:48.9%;top:28.16%" tabindex="0"><span>Barcelona</span></li>
+
+        <li class="pw-pin pw-pin--label pw-pin--left" style="left:64.16%;top:39.97%" tabindex="0"><span>Dubai</span></li>
+        <!-- /repeat -->
+      </ul>
+    </div>
+
+    <ul class="pw-legend">
+      <li><i class="pw-legend__hub"></i>Hub</li>
+      <li><i class="pw-legend__dot"></i>Location</li>
+    </ul>
+
+    <dl class="pw-global__stats">
+      <!-- repeat: global_stats -->
+      <div><dt>9</dt><dd>Locations</dd></div>
+      <div><dt>5</dt><dd>Countries</dd></div>
+      <div><dt>2</dt><dd>Continents</dd></div>
+      <!-- /repeat -->
+    </dl>
+
+    <div class="row g-4 pw-places">
+      <div class="col-md-5">
+        <h3>India</h3>
+        <p>Delhi NCR (Delhi and Uttar Pradesh), Mumbai (Maharashtra), Hyderabad (Telangana), Bangalore (Karnataka), Chennai (Tamil Nadu)</p>
+      </div>
+      <div class="col-md-4">
+        <h3>Europe</h3>
+        <p>Frankfurt (Germany), Milan (Italy), Barcelona (Spain)</p>
+      </div>
+      <div class="col-md-3">
+        <h3>Middle East</h3>
+        <p>Dubai (UAE)</p>
+      </div>
+    </div>
+
+    <p class="pw-global__address text-center"><strong>Frankfurt production unit:</strong> LTS GmbH, Voltastr. 7, 63128 Dietzenbach, Germany</p>
   </div>
 </section>
 
