@@ -53,7 +53,7 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
 .pw-header {position: fixed;top: 0; left: 0; right: 0;z-index: 100;padding-top: 16px; pointer-events: none;           /* only the pill itself is clickable */}
 .pw-nav {pointer-events: auto;padding: 10px 24px;border-radius: 16px;/* background: rgba(28, 22, 26, .78); */border: 1px solid rgba(255, 255, 255, .18);backdrop-filter: blur(30px);-webkit-backdrop-filter: blur(18px);}
 .pw-nav .navbar-brand { padding: 0; }
-.pw-nav .navbar-brand img { height: 46px; width: auto; }
+.pw-nav .navbar-brand img { height: 56px; width: auto; }
 .pw-nav .nav-link {color: #fff;font-weight: 600;font-size: .95rem;padding: .5rem .9rem;transition: color .2s;letter-spacing: 1.5px;}
 
 /* ====================Custom======================== */
@@ -131,6 +131,11 @@ h3 { font-size: clamp(1.4rem, 2.2vw, 1.9rem); }
 .pw-footer address { line-height: 1.8; margin: 0; }
 .pw-social { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 1.25rem; }
 .pw-footer__copy { margin: 48px 0 0; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .12); font-size: .9rem; }
+.pw-footer a i{font-size: 18px;}
+footer img{height: 70px; width: 110px;}
+
+
+
 
 /* ---------- 15. Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
