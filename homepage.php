@@ -764,6 +764,116 @@ get_header(); ?>
 
 
 
+<!-- ================== Testimonial section ============================= -->
+<!-- =============================================== -->
+<!-- =============================================== -->
+<section class="pw-section pw-reviews" id="reviews">
+  <div class="container">
+  <div class="main-title">
+        <h2 class="text-center pw-reviews__title">Trusted by the brands <span>we build for.</span></h2>
+    <p class="pw-reviews__rating text-center">
+      <span class="pw-stars" aria-hidden="true">★★★★★</span>
+      Rated 4.7 out of 5 on Google, from 28 reviews
+    </p>
+  </div>
+  
+    <div class="swiper pw-rswiper">
+      <div class="swiper-wrapper">
+
+        <!-- repeat: one slide per testimonial -->
+        <div class="swiper-slide">
+          <figure class="pw-rcard">
+            <div class="pw-rcard__top">
+              <span class="pw-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <svg class="pw-rcard__mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V20C0 8 7 1 19 0v7c-6 1-9 5-9 10h9v19H0Zm29 0V20C29 8 36 1 48 0v7c-6 1-9 5-9 10h9v19H29Z"/></svg>
+            </div>
+            <blockquote>Our product was featured elegantly at our booth, thanks to Propwood’s thoughtful design and execution. The branding, aesthetics and attention to detail left a lasting impression.</blockquote>
+            <figcaption>
+              <span class="pw-avatar">MA</span>
+              <span><strong>Mansi Arora</strong><small>Marketing Manager, Kerry</small></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-rcard">
+            <div class="pw-rcard__top">
+              <span class="pw-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <svg class="pw-rcard__mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V20C0 8 7 1 19 0v7c-6 1-9 5-9 10h9v19H0Zm29 0V20C29 8 36 1 48 0v7c-6 1-9 5-9 10h9v19H29Z"/></svg>
+            </div>
+            <blockquote>The café-style booth design was a complete crowd-puller. Propwood handled every detail with precision, making the entire experience feel seamless and premium.</blockquote>
+            <figcaption>
+              <span class="pw-avatar">DJ</span>
+              <span><strong>Divya Jain</strong><small>Marketing Manager, DaVinci Gourmet</small></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-rcard">
+            <div class="pw-rcard__top">
+              <span class="pw-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <svg class="pw-rcard__mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V20C0 8 7 1 19 0v7c-6 1-9 5-9 10h9v19H0Zm29 0V20C29 8 36 1 48 0v7c-6 1-9 5-9 10h9v19H29Z"/></svg>
+            </div>
+            <blockquote>Propwood’s attention to detail and execution were truly impressive. The team went above and beyond to deliver exactly what we envisioned.</blockquote>
+            <figcaption>
+              <span class="pw-avatar">PV</span>
+              <span><strong>Priti Vinchhi</strong><small>Marketing Manager, LEAP India</small></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-rcard">
+            <div class="pw-rcard__top">
+              <span class="pw-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <svg class="pw-rcard__mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V20C0 8 7 1 19 0v7c-6 1-9 5-9 10h9v19H0Zm29 0V20C29 8 36 1 48 0v7c-6 1-9 5-9 10h9v19H29Z"/></svg>
+            </div>
+            <blockquote>The double-story mezzanine booth built by Propwood was brilliant. It gave our brand an elevated presence, both literally and figuratively.</blockquote>
+            <figcaption>
+              <span class="pw-avatar">HR</span>
+              <span><strong>Heniel Rupaarelia</strong><small>Founder &amp; Managing Director, ETrav</small></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-rcard">
+            <div class="pw-rcard__top">
+              <span class="pw-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <svg class="pw-rcard__mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V20C0 8 7 1 19 0v7c-6 1-9 5-9 10h9v19H0Zm29 0V20C29 8 36 1 48 0v7c-6 1-9 5-9 10h9v19H29Z"/></svg>
+            </div>
+            <blockquote>Propwood’s booth design for Woodland perfectly reflected our rugged aesthetic. The team nailed the visual appeal while keeping the setup highly functional.</blockquote>
+            <figcaption>
+              <span class="pw-avatar">JG</span>
+              <span><strong>Jayprakash Goutam</strong><small>Assistant Manager, Woodland</small></span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="swiper-slide">
+          <figure class="pw-rcard">
+            <div class="pw-rcard__top">
+              <span class="pw-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <svg class="pw-rcard__mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V20C0 8 7 1 19 0v7c-6 1-9 5-9 10h9v19H0Zm29 0V20C29 8 36 1 48 0v7c-6 1-9 5-9 10h9v19H29Z"/></svg>
+            </div>
+            <blockquote>Extremely high-quality service provider with timely deliverables. Every aspect was taken care of by the Propwood team. Highly satisfied with the overall experience.</blockquote>
+            <figcaption>
+              <span class="pw-avatar">RC</span>
+              <span><strong>Rachit Choudhary</strong><small>Google review</small></span>
+            </figcaption>
+          </figure>
+        </div>
+        <!-- /repeat -->
+
+      </div>
+    </div>
+
+    <!-- <div class="pw-rswiper__bar"></div> -->
+  </div>
+</section>
+
+
 
 
 

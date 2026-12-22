@@ -267,8 +267,8 @@ footer img{height: 70px; width: 110px;}
 .pw-list li::before{content: "";position: absolute;left: 0;top: .62em;width: 10px;height: 10px;border-radius: 50%;background: var(--gold);}
 .pw-section#services{position: relative; isolation: isolate;}
 section#services::before {content: "";position: absolute;inset: 0;
-    background-image: url(https://propwood.in/beta/wp-content/uploads/2026/12/service-background.png);
-    background-size: cover;background-position: center;background-repeat: no-repeat;opacity: 0.12;z-index: -1;pointer-events: none;}
+    background-image: url(https://propwood.in/beta/wp-content/uploads/2026/12/service-background-3.png);
+    background-size: cover;background-position: center;background-repeat: no-repeat;opacity: 0.22;z-index: -1;pointer-events: none;}
 
 
     
@@ -369,17 +369,13 @@ section#services::before {content: "";position: absolute;inset: 0;
           mask-image: linear-gradient(180deg, #000 30%, transparent 88%);
   transition: opacity .5s ease, transform .8s cubic-bezier(.2, .7, .2, 1);
 }
-.why-card:hover::after { opacity: .5; transform: scale(1.04); }
-
+.why-card:hover::after { opacity: .3; transform: scale(1.04); }
+/*  */
 /* ---------- card colours ---------- */
 /* .why-card.card-dark   { --sketch: url(https://propwood.in/beta/wp-content/uploads/2026/12/card-1.png);
                         background: #1e1c1a; color: #fbf6ee; border-color: #1e1c1a; } */
-.why-card.card-dark {
-  --sketch: url(https://propwood.in/beta/wp-content/uploads/2026/12/card-1.png);
-  background: linear-gradient(135deg, #34302b 0%, #24201c 100%);   /* warm charcoal */
-  color: #fbf6ee;
-  border-color: #34302b;
-}
+.why-card.card-dark {--sketch: url(https://propwood.in/beta/wp-content/uploads/2026/12/card-1.png);
+                      background: linear-gradient(135deg, #34302b 0%, #24201c 100%); color: #fbf6ee; border-color: #34302b;}
 .why-card.card-sand   { --sketch: url(https://propwood.in/beta/wp-content/uploads/2026/12/card-2.png);
                         background: linear-gradient(135deg, #fbf6ee 0%, #efe3d2 100%); color: #1e1c1a; }
 .why-card.card-light  { --sketch: url(https://propwood.in/beta/wp-content/uploads/2026/12/card-3.png);
@@ -609,47 +605,19 @@ section#services::before {content: "";position: absolute;inset: 0;
 /* ====================== */
 /* ====================== */
 /* ---------- Contact ---------- */
-.pw-contact { background: linear-gradient(#fff, var(--ivory)); }
+/* .pw-contact { background: linear-gradient(#fff, var(--ivory)); } */
+.pw-contact { background-color: var(--ivory); }
 .pw-contact__title { margin-bottom: 14px; }
 .pw-contact__lead { margin-bottom: clamp(36px, 5vw, 64px); }
 
-.pw-contact__wrap {
-  max-width: 1120px;
-  margin-inline: auto;
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 0 -20px 40px -40px rgba(28, 24, 21, .4);
-}
+.pw-contact__wrap { max-width: 1120px; margin-inline: auto; border-radius: 20px; overflow: hidden; box-shadow: 0 -20px 40px -40px rgba(28, 24, 21, .4);}
 
 /* ----- form (left) ----- */
-.pw-form {
-  height: 100%;
-  padding: clamp(28px, 5vw, 56px);
-  background: #fff;
-}
-.pw-form label {
-  display: block;
-  margin-bottom: 6px;
-  font-size: .8rem;
-  font-weight: 700;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
+.pw-form { height: 100%; padding: clamp(28px, 5vw, 56px); background: #fff;}
+.pw-form label { display: block; margin-bottom: 6px; font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted);}
 .pw-form input,
 .pw-form select,
-.pw-form textarea {
-  width: 100%;
-  padding: 8px 0 10px;
-  font: inherit;
-  color: var(--ink);
-  background: transparent;
-  border: 0;
-  border-bottom: 1px solid rgba(28, 24, 21, .25);
-  border-radius: 0;
-  outline: none;
-  transition: border-color .25s;
-}
+.pw-form textarea {width: 100%; padding: 8px 0 10px; font: inherit; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid rgba(28, 24, 21, .25); border-radius: 0; outline: none; transition: border-color .25s;}
 .pw-form textarea { resize: vertical; min-height: 110px; }
 .pw-form input:focus,
 .pw-form select:focus,
@@ -658,38 +626,12 @@ section#services::before {content: "";position: absolute;inset: 0;
 .pw-form__note { color: var(--muted); }
 
 /* ----- offices (right) ----- */
-.pw-offices {
-  height: 100%;
-  padding: clamp(28px, 5vw, 56px);
-  color: rgba(255, 255, 255, .78);
-  background:
-    radial-gradient(70% 60% at 100% 0%, rgba(184, 137, 60, .25), transparent 70%),
-    var(--dark);
-}
+.pw-offices { height: 100%; padding: clamp(28px, 5vw, 56px); color: rgba(255, 255, 255, .78); background:radial-gradient(70% 60% at 100% 0%, rgba(184, 137, 60, .25), transparent 70%),var(--dark);}
 .pw-office { padding-bottom: 26px; margin-bottom: 26px; border-bottom: 1px solid rgba(230, 197, 133, .28); }
-.pw-office h3 {
-  margin-bottom: 8px;
-  font-size: 1.6rem;
-  color: #fff;
-}
-.pw-office h3 small {                       /* small label next to the city */
-  margin-left: 8px;
-  font-family: var(--font-body);
-  font-size: .78rem;
-  font-weight: 700;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--gold-lt);
-}
+.pw-office h3 { margin-bottom: 8px; font-size: 1.6rem; color: #fff;}
+.pw-office h3 small { margin-left: 8px;font-family: var(--font-body);font-size: .78rem;font-weight: 700;letter-spacing: .08em;text-transform: uppercase;color: var(--gold-lt);}
 .pw-office address { margin: 0 0 10px; font-style: normal; line-height: 1.65; font-size: .97rem; }
-.pw-office a {
-  display: block;
-  width: fit-content;
-  color: #fff;
-  text-decoration: none;
-  line-height: 1.8;
-  transition: color .2s;
-}
+.pw-office a { display: block; width: fit-content; color: #fff; text-decoration: none; line-height: 1.8; transition: color .2s;}
 .pw-office a:hover { color: var(--gold-lt); }
 
 .pw-offices__wa { display: inline-block;color: var(--gold-lt);font-weight: 600;text-decoration: none;border-bottom: 1px solid currentColor;padding-bottom: 2px;}
@@ -699,3 +641,43 @@ section#services::before {content: "";position: absolute;inset: 0;
 @media (max-width: 991.98px) {
   .pw-contact__wrap { border-radius: 16px; }
 }
+
+
+
+
+
+/* ==================== Testimonial section css =================== */
+/* ======================================= */
+/* ======================================= */
+/* ---------- Testimonials ---------- */
+.pw-reviews {
+  /* background:radial-gradient(50% 70% at 0% 0%, rgba(184, 137, 60, .1), transparent 70%),var(--ivory); */
+  /* background: linear-gradient(#fff, var(--ivory)); */
+  background-color: #fff; overflow: hidden;}
+.pw-reviews__title { margin-bottom: 14px; }
+.pw-reviews__title span { background: linear-gradient(90deg, var(--gold), var(--plum)); -webkit-background-clip: text; background-clip: text; color: transparent;}
+.pw-reviews__rating { color: var(--muted); font-weight: 600; margin-bottom: clamp(36px, 5vw, 60px); }
+.pw-stars { color: var(--gold); letter-spacing: 3px; }
+
+.pw-rswiper { overflow: visible; padding: 6px 4px 24px; }   /* visible = the next card peeks in */
+.pw-rswiper .swiper-slide { height: auto; }
+
+.pw-rcard { position: relative;height: 100%;margin: 0;padding: 34px 32px 30px;display: flex; flex-direction: column; background: #fff; border: 1px solid rgba(184, 137, 60, .22); border-radius: 0 0 20px 20px; box-shadow: 0 26px 40px -30px rgba(28, 24, 21, .35); overflow: hidden; transition: transform .4s ease, box-shadow .4s ease;}
+.pw-rcard::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(90deg, var(--gold-lt), var(--gold), var(--bronze));}
+.pw-rcard:hover { transform: translateY(-6px); box-shadow: 0 34px 50px -30px rgba(28, 24, 21, .45); }
+
+.pw-rcard__top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 22px; }
+.pw-rcard__mark { width: 34px; height: 26px; fill: var(--gold-lt); opacity: .75; }
+
+.pw-rcard blockquote { flex: 1; margin: 0 0 28px; font-family: var(--font-heading); font-size: clamp(1.1rem, 1.4vw, 1.3rem); line-height: 1.6; color: var(--ink);}
+
+.pw-rcard figcaption { display: flex; align-items: center; gap: 14px; padding-top: 22px; border-top: 1px solid var(--line); line-height: 1.35;}
+.pw-rcard figcaption strong { display: block; font-size: 1rem; color: var(--ink); }
+.pw-rcard figcaption small { font-size: .88rem; color: var(--muted); }
+
+.pw-avatar { flex: none; width: 46px; height: 46px; display: grid; place-items: center; font-size: .85rem; font-weight: 700; letter-spacing: .04em; color: var(--ink); background: linear-gradient(135deg, var(--gold-lt), var(--gold)); border-radius: 50%;}
+/*  */
+/* thin progress bar under the slider */
+.pw-rswiper__bar.swiper-pagination-progressbar,
+.pw-rswiper__bar { position: relative; display: block; width: min(280px, 60%); height: 2px; margin: 10px auto 0; background: var(--line); border-radius: 2px;}
+.pw-rswiper__bar .swiper-pagination-progressbar-fill { background: var(--gold); border-radius: 2px; }

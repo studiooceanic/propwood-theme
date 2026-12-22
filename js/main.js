@@ -183,3 +183,33 @@
       barObserver.observe(row);
     });
   }
+
+
+
+
+
+
+  // Testimonials: auto-scrolling Swiper
+  var rEl = document.querySelector('.pw-rswiper');
+  if (rEl && typeof Swiper !== 'undefined') {
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    new Swiper(rEl, {
+      loop: true,
+      loopAdditionalSlides: 3,
+      slidesPerView: 1.08,
+      spaceBetween: 18,
+      speed: 900,
+      grabCursor: true,
+      autoplay: reduceMotion ? false : {
+        delay: 3800,
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true
+      },
+      pagination: { el: '.pw-rswiper__bar', type: 'progressbar' },
+      breakpoints: {
+        768:  { slidesPerView: 2.1, spaceBetween: 22 },
+        1100: { slidesPerView: 3,   spaceBetween: 28 }
+      }
+    });
+  }
