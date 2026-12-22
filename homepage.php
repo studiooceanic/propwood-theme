@@ -13,18 +13,10 @@ get_header(); ?>
        hero_button_1 (link), hero_button_2 (link)
      ===================================================== -->
 <section class="pw-hero" id="home">
-  <div class="pw-hero__videos">
-    <!-- repeat: hero_videos -->
+  <div class="pw-hero__videos"> 
     <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster-1.jpg" aria-hidden="true">
       <source src="https://propwood.in/beta/wp-content/uploads/2026/12/main-video.mp4" type="video/mp4">
-    </video>
-    <!-- <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster-2.jpg" aria-hidden="true">
-      <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-2.mp4" type="video/mp4">
-    </video>
-    <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster-3.jpg" aria-hidden="true">
-      <source src="https://propwood.in/beta/wp-content/uploads/2026/12/hero-3.mp4" type="video/mp4">
-    </video> -->
-    <!-- /repeat -->
+    </video> 
   </div>
 
   <div class="container pw-hero__content">
@@ -36,17 +28,15 @@ get_header(); ?>
     </div>
   </div>
 
-
   <!-- <button class="pw-hero__pause" type="button" aria-label="Pause background videos">
     <svg class="i-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
     <svg class="i-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
   </button> -->
-
-
-  
-
 </section>
 
+<!-- ======== Client logo slider ============= -->
+<!-- ===================== -->
+<!-- ===================== -->
 <section class="pw-clients" aria-label="Brands we have worked with">
   <div class="swiper pw-clients__row pw-clients__row--1">
     <ul class="swiper-wrapper pw-clients__list">
@@ -149,6 +139,11 @@ get_header(); ?>
   </div>
 </section>
 
+
+
+<!-- ============= Milestone section stats ================ -->
+<!-- ============================= -->
+<!-- ============================= -->
 <section class="pw-milestones" id="milestones">
   <div class="container">
     <h2 class="pw-milestones__title">Our Milestones</h2>
@@ -180,6 +175,8 @@ get_header(); ?>
 </section>
 
 
+
+
 <!-- =====================================================
      3. SERVICES  (alternating image / text rows)
      ACF repeater: services
@@ -188,12 +185,12 @@ get_header(); ?>
      ===================================================== -->
 <section class="pw-section pw-section--white" id="services">
   <div class="container">
-    <h2 class="text-center pw-section__title">What we build</h2>
- 
+    <div class="main-title">
+        <h2 class="text-center pw-section__title">What we <span>build</span></h2>
+    </div>
 
 <div class="pw-timeline">
   <div class="pw-timeline__line"><span class="pw-timeline__fill"></span></div>
-
 
     <!-- repeat: services -->
     <article class="row align-items-center g-4 g-lg-5 pw-service">
@@ -262,8 +259,7 @@ get_header(); ?>
         </ul>
         <a class="pw-link" href="#contact">Plan your wedding setup</a>
       </div>
-    </article>
-    <!-- /repeat -->
+    </article> 
 
     </div>
 
@@ -272,10 +268,12 @@ get_header(); ?>
 
 
 
+
 <!-- =====================================================
      5. OUR WORK
      ACF repeater: works -> image, client (text), show (text), link
      ===================================================== -->
+<!-- =========================================== -->
 <section class="pw-section  " id="work">
   <div class="container">
     <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 pw-section__title-row">
@@ -330,7 +328,9 @@ get_header(); ?>
  
 
 <!--================== Section Why choose us =======================-->
-
+<!-- =============================================== -->
+<!-- =============================================== -->
+<!-- =============================================== -->
 <section class="why-choose-section">
   <div class="container">
     <div class="main-title">
@@ -408,7 +408,7 @@ get_header(); ?>
       </div>
 
       <!-- Card 05 -->
-      <div class="why-card card-light">
+      <div class="why-card card-light5">
         <div class="why-card-num">05</div>
         <div class="why-card-content">
           <div class="why-icon">
@@ -432,16 +432,22 @@ get_header(); ?>
 
 
 
-
+<!-- ================ Video swiper section (step inside) ================ -->
+<!-- ================================ -->
+<!-- ================================ -->
 <section class="pw-section pw-videos" id="videos">
-  <div class="container">
-    <div class="main-title">
-        <h2 class="text-center pw-videos__title">Step inside.</h2>
-    <p class=" text-center mx-auto  ">Walk through stands we have built, straight from the show floor.</p>
+  <div class="container-fluid">
 
+  <div class="row">
+    <div class="col-lg-3">
+          <div class="main-title">
+              <h2 class="text-center pw-videos__title">Step inside.</h2>
+            <p class="  ">Walk through stands we have built, straight from the show floor.</p>
+
+          </div>
     </div>
-    
-    <div class="swiper pw-vswiper">
+    <div class="col-lg-9">
+            <div class="swiper pw-vswiper">
       <div class="swiper-wrapper">
 
         <!-- repeat this slide for every video -->
@@ -603,6 +609,15 @@ get_header(); ?>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
       </button>
     </div>
+
+    </div>
+  </div>
+
+    
+    
+    
+
+
   </div>
 </section>
 
@@ -684,10 +699,10 @@ get_header(); ?>
 
 
 
-<!-- =========================== -->
-<!-- =========================== -->
-<!-- =========================== -->
-<!-- =========================== -->
+<!-- =============== Glance section (bar section) ================== -->
+<!-- =========================================== -->
+<!-- ====================================== -->
+<!-- ========================================= -->
  <section class="pw-section pw-glance" id="glance">
   <div class="container">
     <div class="main-title">
@@ -752,6 +767,9 @@ get_header(); ?>
 
 
 
+<!-- =================== Contact us section ======================== -->
+<!-- =========================================== -->
+<!-- =========================================== -->
 <section class="pw-section pw-contact" id="contact">
   <div class="container">
     <div class="main-title">
