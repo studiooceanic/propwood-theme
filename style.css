@@ -205,13 +205,15 @@ footer img{height: 70px; width: 110px;}
   --line: rgba(184, 137, 60, .7);    
   --len: 20%;                       
 }
-.pw-about__collage-frame::after {content: "";position: absolute;inset: 0;transform: translate(-34px, -34px);z-index: -1;background:
-    linear-gradient(var(--line), var(--line)) top left / var(--len) 1px no-repeat,
-    linear-gradient(var(--line), var(--line)) top left / 1px var(--len) no-repeat;}
+.pw-about__collage-frame::after {content: "";position: absolute;inset: 0;transform: translate(-28px, -28px);z-index: -1;
+  /* background:linear-gradient(var(--line), var(--line)) top left / var(--len) 1px no-repeat,linear-gradient(var(--line), var(--line)) top left / 1px var(--len) no-repeat; */
+  width: var(--len);height: var(--len);border-top: 1px solid var(--line);border-left: 1px solid var(--line); border-top-left-radius: 12px;
+}  
  
-.pw-about__collage-frame::before {content: ""; position: absolute;inset: 0;transform: translate(26px, 26px);z-index: -1;background:
-    linear-gradient(var(--line), var(--line)) bottom right / var(--len) 1px no-repeat,
-    linear-gradient(var(--line), var(--line)) bottom right / 1px var(--len) no-repeat;}
+.pw-about__collage-frame::before {content: ""; position: absolute;inset: 0;transform: translate(415%, 420%);z-index: -1;
+  /* background:linear-gradient(var(--line), var(--line)) bottom right / var(--len) 1px no-repeat,linear-gradient(var(--line), var(--line)) bottom right / 1px var(--len) no-repeat; */
+    width: var(--len); height: var(--len);border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom-right-radius: 12px;
+}
 .pw-about__swiper {border-radius: 12px;}
 /* small hover movement (optional) */
 .pw-frame::before { transition: transform .4s ease; }
@@ -258,7 +260,7 @@ footer img{height: 70px; width: 110px;}
 /* ---------- 7. Services ---------- */
 .pw-service + .pw-service { margin-top: clamp(56px, 7vw, 104px); }
 .pw-service img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
-.pw-service h3 { font-size: clamp(1.8rem, 3vw, 2.4rem); margin-bottom: .9rem; }
+.pw-service h3 { font-size: clamp(1.8rem, 3vw, 2.4rem); margin-bottom: .9rem; color: var(--gold);}
 .pw-service p { color: var(--muted); font-size: 18px;}
 
 .pw-list { list-style: none; padding: 0; margin: 1.25rem 0 1.75rem; }
@@ -461,6 +463,7 @@ section#services::before {content: "";position: absolute;inset: 0;
   /* =============================== */
   /* ---------- Video swiper section ---------- */
 .pw-videos { background:  var(--ivory)  }
+.pw-videos .left-side-content{padding-left: 50px;}
 .main-title h2 { position: relative; padding-bottom: 22px; margin-bottom: 18px; }
 .main-title h2::after {content: ""; position: absolute; left: 50%; bottom: 0;width: 48px; height: 1px; margin-left: -24px; background: var(--gold);}
 .pw-videos__lead { margin-bottom: clamp(36px, 5vw, 56px); }
@@ -511,7 +514,7 @@ section#services::before {content: "";position: absolute;inset: 0;
 /* ==================================== */
 /* ----------  Global (dotted world map) ---------- */
 .pw-global__lead { margin-bottom: clamp(32px, 5vw, 56px); }
-.pw-map { position: relative; max-width: 1100px; margin-inline: auto; }
+.pw-map { position: relative; max-width: 1100px; margin-inline: auto; overflow: hidden;}
 .pw-map > img { width: 100%; height: auto; }
 .pw-map__pins { list-style: none; margin: 0; padding: 0; }
 
@@ -548,7 +551,7 @@ section#services::before {content: "";position: absolute;inset: 0;
 /* .pw-places { padding-top: 1rem; border-top: 1px solid var(--line); } */
 .pw-places {background: linear-gradient(90deg, var(--gold-lt), var(--gold) 55%, var(--bronze));
   /* background-color: #b8893ca6; */
-  color: #fff;border-radius: 12px;padding: 10px;}
+  color: #fff;border-radius: 12px;padding: 10px; margin: 10px 0;}
 .pw-places .col-md-5{border-right: 1px solid var(--line);margin-top: 0;padding-top: 20px;}
 .pw-places .col-md-4{border-right: 1px solid var(--line);margin-top: 0;padding-top: 20px;}
 
@@ -645,7 +648,6 @@ section#services::before {content: "";position: absolute;inset: 0;
 
 
 
-
 /* ==================== Testimonial section css =================== */
 /* ======================================= */
 /* ======================================= */
@@ -681,3 +683,170 @@ section#services::before {content: "";position: absolute;inset: 0;
 .pw-rswiper__bar.swiper-pagination-progressbar,
 .pw-rswiper__bar { position: relative; display: block; width: min(280px, 60%); height: 2px; margin: 10px auto 0; background: var(--line); border-radius: 2px;}
 .pw-rswiper__bar .swiper-pagination-progressbar-fill { background: var(--gold); border-radius: 2px; }
+
+
+
+
+
+
+
+
+
+
+/* =============== CTA css ==================== */
+/* =================================== */
+/* =================================== */
+/* =================================== */
+/* ---------- CTA ---------- */
+.pw-cta {position: relative;padding: 60px 0;color: #fff; isolation: isolate; overflow: hidden; background: url("https://propwood.in/beta/wp-content/uploads/2026/12/cta-image.jpeg") center / cover no-repeat;}
+.pw-cta::before {                               
+  content: "";
+  position: absolute; inset: 0; z-index: -1;
+  background:
+    radial-gradient(55% 80% at 100% 0%, rgba(184, 137, 60, .3), transparent 70%),
+    linear-gradient(90deg, rgba(20, 14, 16, .94) 0%, rgba(20, 14, 16, .78) 55%, rgba(28, 22, 26, .6) 100%);
+}
+.pw-cta::after {                                
+  content: "";
+  position: absolute; inset: 28px; z-index: -1; pointer-events: none;
+  --l: 64px; --c: rgba(230, 197, 133, .7);
+  background:
+    linear-gradient(var(--c), var(--c)) top left / var(--l) 1px no-repeat,
+    linear-gradient(var(--c), var(--c)) top left / 1px var(--l) no-repeat,
+    linear-gradient(var(--c), var(--c)) bottom right / var(--l) 1px no-repeat,
+    linear-gradient(var(--c), var(--c)) bottom right / 1px var(--l) no-repeat;
+}
+
+.pw-cta__title {
+  max-width: 14ch;
+  margin-bottom: 20px;
+  font-size: clamp(2.4rem, 5vw, 4.25rem);
+  color: #fff;
+}
+.pw-cta__text {
+  max-width: 46ch;
+  margin-bottom: 34px;
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, .8);
+}
+
+/* frosted contact card */
+.pw-cta__card {
+  padding: clamp(24px, 3vw, 36px);
+  background: rgba(255, 255, 255, .07);
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 20px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+.pw-cta__label {
+  margin: 0 0 14px;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--gold-lt);
+}
+.pw-cta__row {
+  display: flex; align-items: center; gap: 16px;
+  padding: 16px 0;
+  color: #fff;
+  text-decoration: none;
+  border-top: 1px solid rgba(255, 255, 255, .16);
+  transition: color .25s, padding-left .25s;
+}
+.pw-cta__row:hover { color: var(--gold-lt); padding-left: 6px; }
+.pw-cta__row svg {
+  flex: none;
+  width: 44px; height: 44px; padding: 11px;
+  fill: none; stroke: var(--gold-lt); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+  border: 1px solid rgba(230, 197, 133, .5);
+  border-radius: 50%;
+}
+.pw-cta__row span { line-height: 1.35; font-weight: 600; }
+.pw-cta__row small { display: block; font-weight: 400; font-size: .82rem; color: rgba(255, 255, 255, .62); }
+
+@media (max-width: 575.98px) {
+  .pw-cta::after { inset: 14px; --l: 40px; }
+}
+
+
+
+
+
+/* ================= Contact Us Page css ================= */
+/* ================================== */
+/* ================================== */
+/* Contact us CSS */
+.pw-contact-page__banner {position: relative;display: flex;min-height: 430px;align-items: center;padding: 150px 0 76px;overflow: hidden;color: #fff;
+  background:
+    linear-gradient(90deg, rgba(28, 22, 26, .88) 0%, rgba(28, 22, 26, .68) 48%, rgba(28, 22, 26, .28) 100%),
+    url("https://propwood.in/beta/wp-content/uploads/2026/12/about-1.webp") center 48% / cover no-repeat;
+}
+.pw-contact-page__banner .container { position: relative; z-index: 1; }
+.pw-contact-page__banner h1 { max-width: 12ch; margin: 0 0 16px; color: #fff; font-size: clamp(3rem, 7vw, 5.5rem);}
+.pw-contact-page__banner > .container > p:not(.pw-contact-page__eyebrow) { max-width: 48ch; margin-bottom: 28px; color: rgba(255, 255, 255, .86); font-size: clamp(1.05rem, 1.7vw, 1.25rem);}
+.pw-contact-page__eyebrow { margin-bottom: 12px; color: var(--gold); font-size: .78rem !important;font-weight: 700; letter-spacing: .16em; text-transform: uppercase;}
+.pw-contact-page__content { padding: clamp(58px, 8vw, 100px) 0; }
+/* .pw-contact-page__intro { max-width: 680px; margin: 0 auto 48px; }
+.pw-contact-page__intro h2 { margin-bottom: 14px; color: var(--bronze); } */
+.pw-contact-page__intro > p:last-child { margin-bottom: 0; color: var(--muted); }
+.pw-contact-page__panels { max-width: 1160px; margin-inline: auto; overflow: hidden; border-radius: 18px; box-shadow: 0 24px 65px rgba(28, 24, 21, .1);}
+.pw-contact-page__form { height: 100%; padding: clamp(28px, 5vw, 58px); background: #fff; }
+.pw-contact-page__form h3,
+.pw-contact-page__details h3 { margin-bottom: 8px; font-size: clamp(1.7rem, 3vw, 2.25rem); }
+.pw-contact-page__form-intro { margin-bottom: 28px; color: var(--muted); font-size: .92rem; }
+.pw-contact-page__form-intro span,
+.pw-contact-page__form label span { color: var(--bronze); }
+.pw-contact-page__form label { display: block; margin-bottom: 6px; color: var(--muted); font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;}
+.pw-contact-page__form input,
+.pw-contact-page__form select,
+.pw-contact-page__form textarea { width: 100%; padding: 9px 0 11px; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid rgba(28, 24, 21, .22); border-radius: 0; font: inherit; outline: none; transition: border-color .2s ease;}
+.pw-contact-page__form textarea { min-height: 112px; resize: vertical; }
+.pw-contact-page__form input:focus,
+.pw-contact-page__form select:focus,
+.pw-contact-page__form textarea:focus { border-color: var(--gold); }
+.pw-contact-page__form ::placeholder { color: rgba(111, 103, 92, .65); }
+.pw-contact-page__form-note { color: var(--muted); font-size: .88rem; }
+.pw-contact-page__details { color: rgba(255, 255, 255, .78); background: radial-gradient(75% 55% at 100% 0%, rgba(184, 137, 60, .25), transparent 72%), var(--dark);}
+.pw-contact-page__details-inner { padding: clamp(28px, 5vw, 58px); }
+.pw-contact-page__details .pw-contact-page__eyebrow { color: var(--gold-lt); }
+.pw-contact-page__details h3 { margin-bottom: 12px; color: #fff; }
+.pw-contact-page__details-intro { margin-bottom: 30px; font-size: .95rem; }
+.pw-contact-page__office { padding: 0 0 22px; margin-bottom: 22px; border-bottom: 1px solid rgba(230, 197, 133, .25);}
+.pw-contact-page__office h4 { margin-bottom: 8px; color: #fff; font-family: var(--font-heading); font-size: 1.45rem; font-weight: 500;}
+.pw-contact-page__office h4 span { margin-left: 7px; color: var(--gold-lt); font-family: var(--font-body); font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;}
+.pw-contact-page__office address { margin: 0 0 8px; font-size: .92rem; font-style: normal; line-height: 1.7; }
+.pw-contact-page__office a { display: block; width: fit-content; color: #fff; font-size: .92rem; line-height: 1.9; text-decoration: none; transition: color .2s ease;}
+.pw-contact-page__office a:hover,
+.pw-contact-page__whatsapp:hover { color: var(--gold-lt); }
+.pw-contact-page__office a i { margin-right: 8px; color: var(--gold-lt); }
+.pw-contact-page__whatsapp { display: inline-flex; align-items: center; gap: 9px; color: #fff; font-weight: 600; text-decoration: none; transition: color .2s ease;}
+.pw-contact-page__whatsapp > i:first-child { color: var(--gold-lt); font-size: 1.2rem; }
+
+@media (max-width: 991.98px) {
+  .pw-contact-page__panels { border-radius: 16px; }
+}
+@media (max-width: 575.98px) {
+  .pw-contact-page__banner { min-height: 390px; padding: 130px 0 58px; background-position: 58% center; }
+  .pw-contact-page__content { padding: 54px 0; }
+  .pw-contact-page__intro { margin-bottom: 32px; }
+}
+
+
+
+
+
+/* ================== animation css ================= */
+/* =================================== */
+/* =================================== */
+/* Homepage scroll reveal: remove this block and its JS to disable. */
+.pw-scroll-reveal {
+  opacity: 0;
+  transition: opacity .65s ease, transform .65s ease;
+}
+.pw-scroll-reveal:not(img) { transform: translateY(29px); }
+.pw-scroll-reveal.is-visible { opacity: 1; }
+.pw-scroll-reveal:not(img).is-visible { transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  .pw-scroll-reveal { opacity: 1; transform: none; transition: none; }
+}
+

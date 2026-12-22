@@ -30,7 +30,7 @@
 <header class="pw-header">
   <div class="container">
     <nav class="navbar navbar-expand-lg pw-nav" aria-label="Main">
-      <a class="navbar-brand" href="#home" aria-label="Propwood home">
+      <a class="navbar-brand" href="https://propwood.in/beta/" aria-label="Propwood home">
         <img src="https://propwood.in/beta/wp-content/uploads/2026/12/logo.png" alt="Propwood: exhibitions, events and weddings" width="78" height="46">
       </a>
 
@@ -41,12 +41,12 @@
 
       <div class="collapse navbar-collapse" id="mainMenu">
         <ul class="navbar-nav mx-auto">
-          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://propwood.in/beta/">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="#about">About us</a></li>
           <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
           <li class="nav-item"><a class="nav-link" href="#work">Our work</a></li>
           <li class="nav-item"><a class="nav-link" href="#global">Global</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact us</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://propwood.in/beta/contact-us/">Contact us</a></li>
         </ul>
         <a class="btn pw-btn pw-btn--sm" href="#contact">Free 3D design</a>
       </div>

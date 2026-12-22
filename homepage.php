@@ -23,7 +23,7 @@ get_header(); ?>
     <h1>Exhibition stands, events and weddings.</h1>
     <p class="pw-hero__lead">Designed, built and delivered by one team, from our own workshop.</p>
     <div class="d-flex flex-wrap gap-3">
-      <a class="btn pw-btn" href="#contact">Get a free 3D design</a>
+      <a class="btn pw-btn" href="https://propwood.in/beta/contact-us/">Get a free 3D design</a>
       <a class="btn pw-btn pw-btn--ghost" href="#work">See our work</a>
     </div>
   </div>
@@ -106,7 +106,7 @@ get_header(); ?>
         </ul>
 
         <div class="d-flex flex-wrap gap-3 mt-4">
-          <a class="btn pw-btn" href="#contact">Talk to our team</a>
+          <a class="btn pw-btn" href="https://propwood.in/beta/contact-us/">Talk to our team</a>
           <!-- <a class="btn pw-btn pw-btn--outline" href="https://propwood.in/beta/wp-content/uploads/2026/12/Propwood-Portfolio-2026.pdf" target="_blank" rel="noopener">Download portfolio</a> -->
         </div>
         <!-- <dl class="pw-stats"> 
@@ -151,22 +151,22 @@ get_header(); ?>
     <div class="row g-0 pw-milestones__row">
 
       <div class="col-6 col-md-3 pw-stat">
-        <p class="pw-stat__num"><span>20</span><i>+</i></p>
+        <p class="pw-stat__num"><span data-count="20">20</span><i>+</i></p>
         <p class="pw-stat__label">Years of experience</p>
       </div>
 
       <div class="col-6 col-md-3 pw-stat">
-        <p class="pw-stat__num"><span>1,000</span><i>+</i></p>
+        <p class="pw-stat__num"><span data-count="1000">1,000</span><i>+</i></p>
         <p class="pw-stat__label">Clients served</p>
       </div>
 
       <div class="col-6 col-md-3 pw-stat">
-        <p class="pw-stat__num"><span>70</span><i>+</i></p>
+        <p class="pw-stat__num"><span data-count="70">70</span><i>+</i></p>
         <p class="pw-stat__label">Exhibition booths built in India</p>
       </div>
 
       <div class="col-6 col-md-3 pw-stat">
-        <p class="pw-stat__num"><span>9</span><i>+</i></p>
+        <p class="pw-stat__num"><span data-count="9">9</span><i>+</i></p>
         <p class="pw-stat__label">Locations across India, Europe and Dubai</p>
       </div>
 
@@ -206,7 +206,7 @@ get_header(); ?>
           <li>Fabricated in our own workshop</li>
           <li>On-site installation and dismantling</li>
         </ul>
-        <a class="pw-link" href="#contact">Get a free 3D design</a>
+        <a class="pw-link" href="https://propwood.in/beta/contact-us/">Get a free 3D design</a>
       </div>
     </article>
 
@@ -223,7 +223,7 @@ get_header(); ?>
           <li>Local build team on the ground</li>
           <li>One point of contact from India</li>
         </ul>
-        <a class="pw-link" href="#contact">Plan an overseas stand</a>
+        <a class="pw-link" href="https://propwood.in/beta/contact-us/">Plan an overseas stand</a>
       </div>
     </article>
 
@@ -240,7 +240,7 @@ get_header(); ?>
           <li>Custom design and fabrication</li>
           <li>Run on site by our crew</li>
         </ul>
-        <a class="pw-link" href="#contact">Talk to us about your event</a>
+        <a class="pw-link" href="https://propwood.in/beta/contact-us/">Talk to us about your event</a>
       </div>
     </article>
 
@@ -257,7 +257,7 @@ get_header(); ?>
           <li>Built in-house, not outsourced</li>
           <li>Planning through to final setup</li>
         </ul>
-        <a class="pw-link" href="#contact">Plan your wedding setup</a>
+        <a class="pw-link" href="https://propwood.in/beta/contact-us/">Plan your wedding setup</a>
       </div>
     </article> 
 
@@ -278,42 +278,42 @@ get_header(); ?>
   <div class="container">
     <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 pw-section__title-row">
       <h2 class="mb-0">Selected work</h2>
-      <a class="pw-link" href="#contact">Start your project</a>
+      <a class="pw-link" href="https://propwood.in/beta/contact-us/">Start your project</a>
     </div>
 
     <div class="row g-3"> 
       <div class="col-md-7">
-        <a class="pw-work" href="#contact">
+        <a class="pw-work" href="https://propwood.in/beta/contact-us/">
           <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-leap.webp" alt="LEAP India stand" loading="lazy">
           <span class="pw-work__text"><strong>LEAP India</strong><small>Bharat Mobility Global Expo</small></span>
         </a>
       </div>
       <div class="col-md-5">
-        <a class="pw-work" href="#contact">
+        <a class="pw-work" href="https://propwood.in/beta/contact-us/">
           <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-gautam.webp" alt="Gautam Solar stand" loading="lazy">
           <span class="pw-work__text"><strong>Gautam Solar</strong><small>REI Expo · 228 sqm</small></span>
         </a>
       </div>
       <div class="col-md-5">
-        <a class="pw-work" href="#contact">
+        <a class="pw-work" href="https://propwood.in/beta/contact-us/">
           <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-kerry.webp" alt="Kerry Ingredients stand" loading="lazy">
           <span class="pw-work__text"><strong>Kerry Ingredients</strong><small>AAHAR · 120 sqm</small></span>
         </a>
       </div>
       <div class="col-md-7">
-        <a class="pw-work" href="#contact">
+        <a class="pw-work" href="https://propwood.in/beta/contact-us/">
           <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-kehem.webp" alt="Kehems Technologies stand" loading="lazy">
           <span class="pw-work__text"><strong>Kehems Technologies</strong><small>ACREX India</small></span>
         </a>
       </div>
       <div class="col-md-7">
-        <a class="pw-work" href="#contact">
+        <a class="pw-work" href="https://propwood.in/beta/contact-us/">
           <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-davinci.webp" alt="Da Vinci Gourmet stand" loading="lazy">
           <span class="pw-work__text"><strong>Da Vinci Gourmet</strong><small>AAHAR · 60 sqm</small></span>
         </a>
       </div>
       <div class="col-md-5">
-        <a class="pw-work" href="#contact">
+        <a class="pw-work" href="https://propwood.in/beta/contact-us/">
           <img src="https://propwood.in/beta/wp-content/uploads/2026/12/work-etrav.webp" alt="etrav stand" loading="lazy">
           <span class="pw-work__text"><strong>etrav and Eagle Crest</strong><small>SATTE India · 108 sqm</small></span>
         </a>
@@ -439,11 +439,12 @@ get_header(); ?>
   <div class="container-fluid">
 
   <div class="row">
-    <div class="col-lg-3">
+    <div class="col-lg-3 left-side-content">
           <div class="main-title">
               <h2 class="text-center pw-videos__title">Step inside.</h2>
             <p class="  ">Walk through stands we have built, straight from the show floor.</p>
 
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quos assumenda quidem commodi debitis rem excepturi maiores nostrum. Voluptatum numquam, eligendi nemo, at doloribus consectetur ipsa suscipit, autem aperiam obcaecati repellendus?</p>
           </div>
     </div>
     <div class="col-lg-9">
@@ -764,6 +765,57 @@ get_header(); ?>
 
 
 
+
+
+
+
+<!-- ============== CTA section ================= -->
+<!-- =============================== -->
+<!-- =============================== -->
+ <section class="pw-cta" id="cta">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-7">
+        <h2 class="pw-cta__title">Let’s build a stand people remember.</h2>
+        <p class="pw-cta__text">Share your show, stand size and dates. We will send you a free 3D design and quote within one working day.</p>
+
+        <div class="d-flex flex-wrap gap-3">
+          <a class="btn pw-btn" href="https://propwood.in/beta/contact-us/">Get a free 3D design</a>
+          <!-- <a class="btn pw-btn pw-btn--ghost" href="https://propwood.in/beta/wp-content/uploads/2026/12/Propwood-Portfolio-2026.pdf" target="_blank" rel="noopener">Download portfolio</a> -->
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="pw-cta__card">
+          <p class="pw-cta__label">Prefer to talk?</p>
+
+          <a class="pw-cta__row" href="tel:+919819159957">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+            <span><small>Call us</small>+91 98191 59957</span>
+          </a>
+
+          <a class="pw-cta__row" href="https://api.whatsapp.com/send/?phone=9372604624" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.4 19L4 20Z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2L9 9Z"/></svg>
+            <span><small>WhatsApp</small>Chat with our team</span>
+          </a>
+
+          <a class="pw-cta__row" href="mailto:marketing@propwood.in">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <span><small>Email</small>marketing@propwood.in</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
 <!-- ================== Testimonial section ============================= -->
 <!-- =============================================== -->
 <!-- =============================================== -->
@@ -960,6 +1012,11 @@ get_header(); ?>
     </div>
   </div>
 </section>
+
+
+
+
+
 
 </main>
 

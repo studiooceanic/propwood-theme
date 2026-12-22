@@ -47,7 +47,38 @@
   logoRow('.pw-clients__row--1', false);
   logoRow('.pw-clients__row--2', true);
 
+
+
+
+  // Homepage scroll reveal: remove this block and its CSS to disable.
+  if (document.querySelector('.pw-hero')) {
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if ('IntersectionObserver' in window && !reduceMotion) {
+      var revealTargets = document.querySelectorAll(
+        '.pw-hero__content > *, #services .pw-service > .col-lg-5, ' +
+        'main > section:not(.pw-hero):not(.pw-clients) .container > :not(.row), ' +
+        'main > section:not(.pw-hero):not(.pw-clients) .container > .row > *, ' +
+        'main > section:not(.pw-hero):not(.pw-clients) .container-fluid > :not(.row), ' +
+        'main > section:not(.pw-hero):not(.pw-clients) .container-fluid > .row > *'
+      );
+      var revealObserver = new IntersectionObserver(function (entries, observer) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+      revealTargets.forEach(function (target) {
+        target.classList.add('pw-scroll-reveal');
+        revealObserver.observe(target);
+      });
+    }
+  }
+
 });
+
+
 
 
   // Services timeline: line fills as you scroll
@@ -148,24 +179,24 @@
 
 
   // Stands at a glance: bars grow and numbers count up when scrolled into view
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var countUp = function (el, delay, format) {
+    var end = parseInt(el.getAttribute('data-count'), 10);
+    var start = null, duration = 1400;
+    var step = function (ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      var value = Math.round(end * eased);
+      el.textContent = format ? value.toLocaleString('en-IN') : value;
+      if (p < 1) requestAnimationFrame(step);
+    };
+    el.textContent = '0';
+    setTimeout(function () { requestAnimationFrame(step); }, delay);
+  };
+
   var bars = document.querySelectorAll('.pw-bar');
   if (bars.length) {
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    var countUp = function (el, delay) {
-      var end = parseInt(el.getAttribute('data-count'), 10);
-      var start = null, duration = 1400;
-      var step = function (ts) {
-        if (!start) start = ts;
-        var p = Math.min((ts - start) / duration, 1);
-        var eased = 1 - Math.pow(1 - p, 3);             // slows at the end
-        el.textContent = Math.round(end * eased);
-        if (p < 1) requestAnimationFrame(step);
-      };
-      el.textContent = '0';
-      setTimeout(function () { requestAnimationFrame(step); }, delay);
-    };
-
     var barObserver = new IntersectionObserver(function (entries, obs) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
@@ -181,6 +212,21 @@
     bars.forEach(function (row) {
       if (reduce) { row.classList.add('is-in'); return; }
       barObserver.observe(row);
+    });
+  }
+
+  var milestoneNumbers = document.querySelectorAll('.pw-stat__num [data-count]');
+  if (milestoneNumbers.length && !reduce && 'IntersectionObserver' in window) {
+    var milestoneObserver = new IntersectionObserver(function (entries, obs) {
+      entries.forEach(function (entry, index) {
+        if (!entry.isIntersecting) return;
+        countUp(entry.target, index * 100, true);
+        obs.unobserve(entry.target);
+      });
+    }, { threshold: 0.4 });
+
+    milestoneNumbers.forEach(function (number) {
+      milestoneObserver.observe(number);
     });
   }
 
