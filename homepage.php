@@ -28,10 +28,10 @@ get_header(); ?>
     </div>
   </div>
 
-  <!-- <button class="pw-hero__pause" type="button" aria-label="Pause background videos">
+   <!-- <button class="pw-hero__pause" type="button" aria-label="Pause background videos">
     <svg class="i-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
     <svg class="i-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-  </button> -->
+  </button>  -->
 </section>
 
 <!-- ======== Client logo slider ============= -->
@@ -206,7 +206,9 @@ get_header(); ?>
           <li>Fabricated in our own workshop</li>
           <li>On-site installation and dismantling</li>
         </ul>
-        <a class="pw-link" href="https://propwood.in/beta/contact-us/">Get a free 3D design</a>
+        <!-- <a class="pw-link" href="https://propwood.in/beta/contact-us/"> -->
+          <a class="pw-link" href="#" data-bs-toggle="modal" data-bs-target="#enquiryModal" data-service="Exhibition stand">
+          Get a free 3D design</a>
       </div>
     </article>
 
@@ -223,7 +225,9 @@ get_header(); ?>
           <li>Local build team on the ground</li>
           <li>One point of contact from India</li>
         </ul>
-        <a class="pw-link" href="https://propwood.in/beta/contact-us/">Plan an overseas stand</a>
+        <!-- <a class="pw-link" href="https://propwood.in/beta/contact-us/"> -->
+        <a class="pw-link" href="#" data-bs-toggle="modal" data-bs-target="#enquiryModal" data-service="Exhibition stand">
+          Plan an overseas stand</a>
       </div>
     </article>
 
@@ -240,7 +244,9 @@ get_header(); ?>
           <li>Custom design and fabrication</li>
           <li>Run on site by our crew</li>
         </ul>
-        <a class="pw-link" href="https://propwood.in/beta/contact-us/">Talk to us about your event</a>
+        <!-- <a class="pw-link" href="https://propwood.in/beta/contact-us/"> -->
+        <a class="pw-link" href="#" data-bs-toggle="modal" data-bs-target="#enquiryModal" data-service="Exhibition stand">
+          Talk to us about your event</a>
       </div>
     </article>
 
@@ -257,7 +263,9 @@ get_header(); ?>
           <li>Built in-house, not outsourced</li>
           <li>Planning through to final setup</li>
         </ul>
-        <a class="pw-link" href="https://propwood.in/beta/contact-us/">Plan your wedding setup</a>
+        <!-- <a class="pw-link" href="https://propwood.in/beta/contact-us/"> -->
+        <a class="pw-link" href="#" data-bs-toggle="modal" data-bs-target="#enquiryModal" data-service="Exhibition stand">
+          Plan your wedding setup</a>
       </div>
     </article> 
 
@@ -1019,5 +1027,72 @@ get_header(); ?>
 
 
 </main>
+
+
+<!-- ========== pop up form ================== -->
+<!-- ============================ -->
+<!-- ============================ -->
+<!-- ============================ -->
+ <div class="modal fade pw-modal" id="enquiryModal" tabindex="-1" aria-labelledby="enquiryTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+
+      <button type="button" class="pw-modal__close" data-bs-dismiss="modal" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+
+      <div class="row g-0">
+
+        <!-- left: short pitch -->
+        <div class="col-md-5 pw-modal__side">
+          <h2 id="enquiryTitle">Get a free 3D design and quote.</h2>
+          <p>Tell us about your project. We will reply within one working day.</p>
+          <ul>
+            <li>Free 3D design</li>
+            <li>Built in our own workshop</li>
+            <li>20+ years of experience</li>
+          </ul>
+        </div>
+
+        <!-- right: form -->
+        <div class="col-md-7 pw-modal__body">
+          <form class="pw-form" action="#" method="post">
+            <div class="row g-4">
+              <div class="col-12">
+                <label for="eq-service">I am interested in</label>
+                <select id="eq-service" name="service">
+                  <option>Exhibition stand</option>
+                  <option>International exhibition</option>
+                  <option>Event</option>
+                  <option>Wedding</option>
+                </select>
+              </div>
+              <div class="col-sm-6">
+                <label for="eq-name">Full name</label>
+                <input id="eq-name" name="name" type="text" required autocomplete="name">
+              </div>
+              <div class="col-sm-6">
+                <label for="eq-phone">Phone</label>
+                <input id="eq-phone" name="phone" type="tel" required autocomplete="tel">
+              </div>
+              <div class="col-12">
+                <label for="eq-email">Email</label>
+                <input id="eq-email" name="email" type="email" required autocomplete="email">
+              </div>
+              <div class="col-12">
+                <label for="eq-msg">Project details</label>
+                <textarea id="eq-msg" name="message" rows="3" placeholder="Show name, stand size, dates"></textarea>
+              </div>
+              <div class="col-12">
+                <button class="btn pw-btn w-100" type="submit">Request free 3D design</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
 
 <?php get_footer(); ?>

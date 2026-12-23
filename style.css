@@ -839,10 +839,7 @@ section#services::before {content: "";position: absolute;inset: 0;
 /* =================================== */
 /* =================================== */
 /* Homepage scroll reveal: remove this block and its JS to disable. */
-.pw-scroll-reveal {
-  opacity: 0;
-  transition: opacity .65s ease, transform .65s ease;
-}
+.pw-scroll-reveal {opacity: 0;transition: opacity .65s ease, transform .65s ease;}
 .pw-scroll-reveal:not(img) { transform: translateY(29px); }
 .pw-scroll-reveal.is-visible { opacity: 1; }
 .pw-scroll-reveal:not(img).is-visible { transform: translateY(0); }
@@ -850,3 +847,30 @@ section#services::before {content: "";position: absolute;inset: 0;
   .pw-scroll-reveal { opacity: 1; transform: none; transition: none; }
 }
 
+
+
+/* ============ popup form css ================ */
+/* ============================ */
+/* ============================ */
+/* ============================ */
+/* ---------- Enquiry popup ---------- */
+.pw-modal .modal-content { position: relative; border: 0; border-radius: 20px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(20, 14, 16, .6);}
+.modal-backdrop.show { opacity: .62; background: #140e10; }
+
+.pw-modal__side { padding: clamp(28px, 4vw, 44px); color: rgba(255, 255, 255, .8); background:
+    radial-gradient(70% 60% at 100% 0%, rgba(184, 137, 60, .28), transparent 70%), var(--dark);}
+.pw-modal__side h2 { font-size: clamp(1.6rem, 2.4vw, 2.1rem); color: #fff; margin-bottom: 14px; }
+.pw-modal__side ul { list-style: none; padding: 0; margin: 24px 0 0; }
+.pw-modal__side li { position: relative; padding-left: 26px; margin-bottom: .55rem; }
+.pw-modal__side li::before { content: ""; position: absolute; left: 0; top: .8em; width: 14px; height: 1px; background: var(--gold-lt);}
+.pw-modal__body { padding: clamp(28px, 4vw, 44px); background: #fff; }
+.pw-modal .pw-form { padding: 0; height: auto; }
+
+.pw-modal__close { position: absolute; top: 14px; right: 14px; z-index: 5;width: 40px; height: 40px; display: grid; place-items: center; background: #fff; border: 1px solid rgba(28, 24, 21, .2); border-radius: 50%; cursor: pointer; transition: background .2s, border-color .2s;}
+.pw-modal__close svg { width: 16px; height: 16px; fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-linecap: round; }
+.pw-modal__close:hover { background: var(--gold-lt); border-color: var(--gold); }
+
+@media (max-width: 767.98px) {
+  .pw-modal__side { display: none; }               
+  .pw-modal__body { padding-top: 56px; }
+}
