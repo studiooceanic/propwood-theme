@@ -1080,7 +1080,7 @@
 /* =========================================================
    VIDEO SHOWCASE SECTION + LIGHTBOX POPUP
 ========================================================= */
-.pw-videos {
+/* .pw-videos {
   background-color: var(--pw-black);
   color: var(--pw-text-light);
   padding: clamp(4.5rem, 8vw, 7rem) 0;
@@ -1088,7 +1088,30 @@
 
 .pw-videos-header {
   margin-bottom: clamp(2.5rem, 4.5vw, 3.75rem);
+} */
+
+.pw-videos {
+  position: relative;
+  background-color: var(--pw-black);
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(23, 20, 18, 0.86) 0%,
+      rgba(23, 20, 18, 0.78) 50%,
+      rgba(23, 20, 18, 0.92) 100%
+    ),
+    url('https://propwood.in/beta/wp-content/uploads/2026/12/background-new-black-scaled.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: var(--pw-text-light);
+  padding: clamp(4.5rem, 8vw, 7rem) 0;
 }
+
+.pw-videos-header {
+  margin-bottom: clamp(2.5rem, 4.5vw, 3.75rem);
+}
+
 
 /* Individual Video Card */
 .pw-video-card {
@@ -1282,14 +1305,30 @@
 
 
 
-
-
+ 
 
 
 /* ============ Footer css ================ */
 
 /* ---------- 14. Footer ---------- */
-.pw-footer { background: #151014; color: rgba(255, 255, 255, .72); padding: 72px 0 28px; font-size: .97rem; }
+.pw-footer { 
+    position: relative;
+    /* background: #151014;  */
+    color: rgba(255, 255, 255, .72); padding: 72px 0 28px; font-size: .97rem; 
+     background-color: var(--pw-black);
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(23, 20, 18, 0.86) 0%,
+      rgba(23, 20, 18, 0.58) 50%,
+      rgba(23, 20, 18, 0.52) 100%
+    ),
+    url('https://propwood.in/beta/wp-content/uploads/2026/12/footer-background.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
 .pw-footer h4 { font-family: var(--font-body); font-weight: 700; font-size: 1rem; color: #fff; margin-bottom: 1rem; }
 .pw-footer a { color: rgba(255, 255, 255, .72); text-decoration: none; transition: color .2s; }
 .pw-footer a:hover { color: var(--gold-lt); }
