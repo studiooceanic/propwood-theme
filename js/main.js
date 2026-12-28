@@ -76,7 +76,7 @@
     }
   }
 
-});
+
 
 
 
@@ -259,3 +259,22 @@
       }
     });
   }
+
+
+
+    // Enquiry popup: pre-select the service from the clicked button
+  var enquiry = document.getElementById('enquiryModal');
+  if (enquiry) {
+    enquiry.addEventListener('show.bs.modal', function (event) {
+      var trigger = event.relatedTarget;                       // the button that was clicked
+      var service = trigger && trigger.getAttribute('data-service');
+      var select = enquiry.querySelector('#eq-service');
+      if (service && select) {
+        Array.prototype.forEach.call(select.options, function (opt) {
+          if (opt.text === service) select.value = opt.value;
+        });
+      }
+    });
+  }
+
+});

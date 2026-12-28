@@ -1,0 +1,554 @@
+  /* =========================================================
+       ROOT VARIABLES — Full Site Colour & Typography System
+    ========================================================= */
+    :root {
+      /* Brand Palette */
+      --pw-black: #171412;          /* Show floor black — Text, work gallery, dark overlays */
+      /* --pw-paper: #FAF8F5;           */
+      --pw-paper: #faf6ef; 
+      --pw-birch: #E9DFD0;          /* Birch ply — Alternating sections, soft borders (25%) */
+      --pw-walnut: #38312B;         /* Walnut — Cards on black, secondary dark text */
+      --pw-accent: #B8430F;         /* Brand accent — Buttons, highlights (5–10%) */
+      --pw-accent-hover: #96340a;   /* Darker hover state for accent */
+
+      /* Semantic Text Colors */
+      --pw-text-dark: var(--pw-black);
+      --pw-text-dark-muted: rgba(56, 49, 43, 0.78); /* Walnut muted */
+      --pw-text-light: var(--pw-paper);
+      --pw-text-light-muted: rgba(250, 248, 245, 0.8);
+      --pw-text-light-subtle: rgba(233, 223, 208, 0.7); /* Birch subtle */
+
+      /* Typography (Archivo Expanded + Archivo Regular) */
+      --pw-font-family:  "Montserrat", sans-serif;
+      --pw-heading-stretch: 125%;   /* Archivo Expanded */
+      --pw-body-stretch: 100%;      /* Archivo Regular */
+      --pw-nav-font-size: 14px;
+      --pw-nav-letter-spacing: 0.16em;
+      --pw-hero-title-size: clamp(2.5rem, 6vw, 5.25rem);
+      --pw-section-title-size: clamp(2.25rem, 4.2vw, 3.75rem);
+      --pw-eyebrow-size: 0.75rem;
+      --pw-para-size: 0.9rem;
+
+      /* Layout & Geometry */
+      --pw-radius: 0px;             /* Square corners per brand guide */
+      --pw-nav-height: 82px;
+
+      /* Navbar Frosted Glass (Show floor black tint) */
+      --pw-glass-bg: rgba(23, 20, 18, 0.72);
+      --pw-glass-blur: 16px;
+      --pw-glass-border: rgba(233, 223, 208, 0.16);
+      --pw-glass-shadow: 0 8px 32px rgba(23, 20, 18, 0.25);
+
+      /* Hero Video Overlays (Show floor black gradient) */
+      --pw-top-gradient: linear-gradient(
+        to bottom,
+        rgba(23, 20, 18, 0.62) 0%,
+        rgba(23, 20, 18, 0) 30%
+      );
+      --pw-bottom-gradient: linear-gradient(
+        to top,
+        rgba(23, 20, 18, 0.94) 0%,
+        rgba(23, 20, 18, 0.62) 34%,
+        rgba(23, 20, 18, 0.18) 60%,
+        rgba(23, 20, 18, 0) 82%
+      );
+
+      /* Transitions */
+      --pw-transition: all 0.35s ease;
+    }
+
+    /* =========================================================
+       BASE STYLES
+    ========================================================= */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--pw-paper);
+      color: var(--pw-text-dark);
+      font-family: var(--pw-font-family);
+      font-stretch: var(--pw-body-stretch);
+      overflow-x: clip; /* Keeps position: sticky working */
+    }
+
+    /* Utility for Archivo Expanded Headlines */
+    .pw-expanded {
+      font-family: var(--pw-font-family);
+      font-stretch: var(--pw-heading-stretch);
+      font-variation-settings: "wdth" 125;
+    }
+
+    /* =========================================================
+       NAVBAR (Transparent -> Frosted Glass on Scroll)
+    ========================================================= */
+    .pw-navbar {
+      min-height: var(--pw-nav-height);
+      padding: 1rem 0;
+      background: transparent;
+      border-bottom: 1px solid transparent;
+      transition: var(--pw-transition);
+      z-index: 1030;
+    }
+
+    .pw-navbar.scrolled,
+    .pw-navbar.menu-open {
+      background: var(--pw-glass-bg);
+      backdrop-filter: blur(var(--pw-glass-blur));
+      -webkit-backdrop-filter: blur(var(--pw-glass-blur));
+      border-bottom: 1px solid var(--pw-glass-border);
+      box-shadow: var(--pw-glass-shadow);
+      padding: 0.7rem 0;
+    }
+
+    .pw-navbar .navbar-brand {
+      font-family: var(--pw-font-family);
+      font-stretch: var(--pw-heading-stretch);
+      font-variation-settings: "wdth" 125;
+      font-weight: 600;
+      font-size: 1.2rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--pw-text-light);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .pw-navbar .navbar-brand img {
+      height: 70px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .pw-navbar .navbar-nav {
+      gap: clamp(0.75rem, 2.2vw, 2.4rem);
+    }
+
+    .pw-navbar .nav-link {
+      font-family: var(--pw-font-family);
+      font-size: var(--pw-nav-font-size);
+      font-weight: 500;
+      letter-spacing: var(--pw-nav-letter-spacing);
+      text-transform: uppercase;
+      color: var(--pw-text-light-muted);
+      padding: 0.4rem 0;
+      position: relative;
+      transition: var(--pw-transition);
+    }
+
+    .pw-navbar .nav-link:hover,
+    .pw-navbar .nav-link.active {
+      color: var(--pw-text-light);
+    }
+
+    .pw-navbar .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--pw-accent);
+      transition: width 0.3s ease;
+    }
+
+    .pw-navbar .nav-link:hover::after,
+    .pw-navbar .nav-link.active::after {
+      width: 100%;
+    }
+
+    .pw-navbar .navbar-toggler {
+      border: 1px solid rgba(250, 248, 245, 0.35);
+      border-radius: var(--pw-radius);
+      padding: 0.4rem 0.65rem;
+    }
+
+    .pw-navbar .navbar-toggler:focus {
+      box-shadow: none;
+    }
+
+    .pw-navbar .navbar-toggler-icon {
+      filter: invert(1);
+    }
+
+    /* =========================================================
+       HERO SECTION (Single Autoplay Muted Video)
+    ========================================================= */
+    .pw-hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      min-height: 600px;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      background-color: var(--pw-black);
+    }
+
+    .pw-hero-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+    }
+
+    .pw-hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: var(--pw-top-gradient), var(--pw-bottom-gradient);
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .pw-hero-content {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      padding-bottom: clamp(2.5rem, 5vh, 4.25rem);
+    }
+
+    .pw-hero-eyebrow {
+      font-size: var(--pw-eyebrow-size);
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--pw-text-light-subtle);
+      margin-bottom: 0.6rem;
+    }
+
+    .pw-hero-title {
+      font-size: var(--pw-hero-title-size);
+      font-weight: 200;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1;
+      color: var(--pw-text-light);
+      margin: 0;
+    }
+
+    .pw-hero-desc {
+      font-size: var(--pw-para-size);
+      font-weight: 400;
+      line-height: 1.75;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--pw-text-light-muted);
+      margin: 0;
+      max-width: 440px;
+    }
+
+    /* =========================================================
+       SERVICES / SOLUTIONS SECTION (Sticky Left + Scroll Right)
+    ========================================================= */
+    .pw-services {
+      background-color: var(--pw-paper);
+      color: var(--pw-text-dark);
+      padding: clamp(4.5rem, 8vw, 7.5rem) 0;
+    }
+
+    /* Sticky Left Column */
+    .pw-services-sticky {
+      position: relative;
+    }
+
+    @media (min-width: 992px) {
+      .pw-services-sticky {
+        position: sticky;
+        top: 200px;
+      }
+    }
+
+    .pw-section-eyebrow {
+      font-size: var(--pw-eyebrow-size);
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--pw-accent);
+      margin-bottom: 1.25rem;
+    }
+
+    .pw-section-title {
+      font-size: 90px;
+      font-weight: 200;
+      line-height: 1.04;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--pw-black);
+      margin-bottom: 1.5rem;
+    }
+
+    .pw-section-subtitle {
+      font-size: var(--pw-para-size);
+      line-height: 1.75;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--pw-text-dark-muted);
+      max-width: 340px;
+      margin: 0;
+    }
+
+    /* Right Column: Service Cards Stack */
+    .pw-service-list {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(3.5rem, 6vw, 5.5rem);
+    }
+
+    .pw-service-card {
+      padding-bottom: clamp(2.5rem, 4vw, 3.5rem);
+      border-bottom: 1px solid var(--pw-birch);
+    }
+
+    .pw-service-card:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    /* Large Photo Container (Square Corners) */
+    .pw-service-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 8;
+      overflow: hidden;
+      background-color: var(--pw-birch);
+      border-radius: var(--pw-radius);
+      margin-bottom: 1.75rem;
+      border-radius: 20px;
+    }
+
+    .pw-service-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 20px;
+      transition: transform 0.7s ease;
+    }
+
+    .pw-service-card:hover .pw-service-media img {
+      transform: scale(1.04);
+    }
+
+    /* Service Card Footer Details */
+    .pw-service-index {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--pw-accent);
+      margin-bottom: 0.5rem;
+    }
+
+    .pw-service-heading {
+      font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+      font-weight: 400;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      line-height: 1.15;
+      color: var(--pw-black);
+      margin-bottom: 1.25rem;
+    }
+
+    .pw-service-desc {
+      font-size: 0.88rem;
+      line-height: 1.75;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--pw-text-dark-muted);
+      margin-bottom: 0;
+    }
+
+    /* Brand Accent Button (Square Corners) */
+    .pw-btn-accent {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      background-color: var(--pw-accent);
+      color: var(--pw-paper);
+      border: 1px solid var(--pw-accent);
+      border-radius: var(--pw-radius);
+      padding: 0.78rem 1.65rem;
+      font-family: var(--pw-font-family);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: var(--pw-transition);
+      border-radius: 50px;
+    }
+
+    .pw-btn-accent:hover {
+      background-color: var(--pw-black);
+      border-color: var(--pw-black);
+      color: var(--pw-paper);
+    }
+
+    .pw-btn-accent span {
+      transition: transform 0.3s ease;
+    }
+
+    .pw-btn-accent:hover span {
+      transform: translateX(4px);
+    }
+
+    /* =========================================================
+       RESPONSIVE ADJUSTMENTS
+    ========================================================= */
+    @media (max-width: 991.98px) {
+      .pw-navbar .navbar-collapse {
+        padding-top: 1rem;
+        padding-bottom: 0.5rem;
+      }
+
+      .pw-navbar .navbar-nav {
+        gap: 0.5rem;
+      }
+
+      .pw-hero-desc {
+        max-width: 100%;
+        margin-top: 1rem;
+      }
+
+      .pw-services-sticky {
+        margin-bottom: 3rem;
+      }
+
+      .pw-section-subtitle {
+        max-width: 100%;
+      }
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ========================================== */
+/* ========================================== */
+/* ========================================== */
+/* =========================================================
+   WHY BRANDS CHOOSE US SECTION (Dark Frosted 5-Card Layout)
+========================================================= */
+.pw-why-us {
+  position: relative;
+  background-color: var(--pw-black);
+  color: var(--pw-text-light);
+  padding: clamp(4.5rem, 8vw, 7.5rem) 0;
+  overflow: hidden;
+}
+
+/* Optional moody background image + dark Show floor black overlay */
+.pw-why-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://propwood.in/beta/wp-content/uploads/2026/12/service-weddings.webp');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.9;
+  z-index: 1;
+}
+
+.pw-why-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(23, 20, 18, 0.88) 0%,
+    rgba(23, 20, 18, 0.72) 50%,
+    rgba(23, 20, 18, 0.94) 100%
+  );
+  z-index: 2;
+  pointer-events: none;
+}
+
+.pw-why-inner {
+  position: relative;
+  z-index: 3;
+}
+
+/* Top Header Block */
+.pw-why-eyebrow {
+  font-size: var(--pw-eyebrow-size);
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--pw-accent);
+  margin-bottom: 1rem;
+}
+
+.pw-why-title {
+  font-size: 90px;
+  font-weight: 200;
+  line-height: 1.06;
+  letter-spacing: 0.02em;
+  color: var(--pw-text-light);
+  margin-bottom: 1.25rem;
+}
+
+.pw-why-lead {
+  font-size: var(--pw-para-size);
+  line-height: 1.7;
+  color: var(--pw-text-light-muted);
+  max-width: 680px;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+/* 5-Column Frosted Card Grid */
+.pw-why-card {
+  height: 100%;
+  min-height: 255px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.75rem 1.5rem;
+  background: rgba(56, 49, 43, 0.38); /* Walnut frosted tint */
+  backdrop-filter: blur(var(--pw-glass-blur));
+  -webkit-backdrop-filter: blur(var(--pw-glass-blur));
+  border: 1px solid rgba(233, 223, 208, 0.14); /* Birch subtle border */
+  border-radius: var(--pw-radius);
+  transition: var(--pw-transition);
+  border-radius: 12px;
+}
+
+.pw-why-card:hover {
+  background: rgba(56, 49, 43, 0.62);
+  border-color: var(--pw-accent);
+  transform: translateY(-4px);
+}
+
+.pw-why-num {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--pw-accent);
+  margin-bottom: 2.5rem;
+}
+
+.pw-why-card-title {
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--pw-text-light);
+  margin-bottom: 0.75rem;
+}
+
+.pw-why-card-text {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--pw-text-light-muted);
+  margin-bottom: 0;
+}

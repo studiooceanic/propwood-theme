@@ -9,3 +9,59 @@ function propwood_assets() {
   wp_enqueue_script('propwood-main', get_template_directory_uri() . '/js/main.js', array('bootstrap', 'swiper'), '1.2', true);
   }
 add_action('wp_enqueue_scripts', 'propwood_assets');
+
+
+
+// Classic editor (title on top, Publish box on the right) for ALL pages
+add_filter('use_block_editor_for_post_type', function ($use_block_editor, $post_type) {
+  if ($post_type === 'page') return false;
+  return $use_block_editor;          // posts and other types keep the block editor
+}, 10, 2);
+
+
+// function my_page_styles() {
+//     if ( is_page( 'homepage-2' ) ) {
+//         $file = '/css/new-page.css';
+
+//         wp_enqueue_style(
+//             'new-page-style',
+//             get_stylesheet_directory_uri() . $file,
+//             array(),
+//             filemtime( get_stylesheet_directory() . $file )  
+//         );
+//     }
+// }
+// add_action( 'wp_enqueue_scripts', 'my_page_styles', 20 );
+
+
+
+
+function my_page_styles() {
+    if ( is_page( 'homepage-2' ) ) {
+
+        // Remove the theme's style.css on this page only
+        $main_css = get_stylesheet_uri();
+        $styles   = wp_styles();
+
+        foreach ( $styles->queue as $handle ) {
+            $src = isset( $styles->registered[ $handle ] ) ? $styles->registered[ $handle ]->src : '';
+
+            if ( $src && strtok( $src, '?' ) === $main_css ) {
+                wp_dequeue_style( $handle );
+            }
+        }
+
+        // Load only the new page CSS
+        $file = '/css/new-page.css';
+
+        wp_enqueue_style(
+            'new-page-style',
+            get_stylesheet_directory_uri() . $file,
+            array(),
+            filemtime( get_stylesheet_directory() . $file )
+        );
+    }
+}
+add_action( 'wp_enqueue_scripts', 'my_page_styles', 100 );
+
+ 
