@@ -277,4 +277,104 @@
     });
   }
 
+
+// Testimonial swiper homepage 2
+  (function () {
+  const swiperEl = document.getElementById('pwTestimonialSwiper');
+  const currentEl = document.getElementById('pwTestiCurrent');
+  const totalEl = document.getElementById('pwTestiTotal');
+
+  if (!swiperEl) return;
+
+  const totalSlides = swiperEl.querySelectorAll('.swiper-slide').length;
+  totalEl.textContent = totalSlides;
+
+  const testimonialSwiper = new Swiper('#pwTestimonialSwiper', {
+    loop: true,
+    centeredSlides: true,
+    slidesPerView: 1.15,
+    spaceBetween: 32,
+    speed: 6000,               // Smooth consistent glide speed (higher = slower)
+    allowTouchMove: true,
+    autoplay: {
+      delay: 0,                // Continuous movement with zero pause between slides
+      disableOnInteraction: false,
+      pauseOnMouseEnter: true, // Pauses smoothly when a user hovers to read
+    },
+    breakpoints: {
+      768: {
+        slidesPerView: 1.55,
+        spaceBetween: 40,
+      },
+      1200: {
+        slidesPerView: 1.9,
+        spaceBetween: 52,
+      },
+    },
+    on: {
+      init: function () {
+        currentEl.textContent = this.realIndex + 1;
+      },
+      slideChange: function () {
+        currentEl.textContent = this.realIndex + 1;
+      },
+    },
+  });
+})();
+
+
+
+
+
+
+// =========== Video pop up functionality for homepage 2 ===========
+(function () {
+  const modal = document.getElementById('pwVideoModal');
+  const closeBtn = document.getElementById('pwVideoClose');
+  const player = document.getElementById('pwPopupVideo');
+  const cards = document.querySelectorAll('.pw-video-card');
+
+  if (!modal || !player) return;
+
+  function openModal(videoSrc) {
+    player.src = videoSrc;
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    player.play().catch(() => {});
+  }
+
+  function closeModal() {
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    player.pause();
+    player.removeAttribute('src');
+    player.load();
+  }
+
+  // Open popup on card click
+  cards.forEach((card) => {
+    card.addEventListener('click', () => {
+      const src = card.getAttribute('data-video');
+      if (src) openModal(src);
+    });
+  });
+
+  // Close on cross button click
+  closeBtn.addEventListener('click', closeModal);
+
+  // Close when clicking empty backdrop area outside the video
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) closeModal();
+  });
+
+  // Close on Escape key
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+      closeModal();
+    }
+  });
+})();
+
 });
