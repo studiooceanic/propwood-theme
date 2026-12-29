@@ -377,4 +377,27 @@
   });
 })();
 
+
+
+
+
+
+// ========== About us swiper ==========
+(function () {
+  const aboutSwiperEl = document.getElementById('pwAboutSwiper');
+  if (!aboutSwiperEl) return;
+
+  new Swiper('#pwAboutSwiper', {
+    loop: true,
+    slidesPerView: 1,
+    speed: 900,
+    autoplay: {
+      delay: 3000,
+      disableOnInteraction: false,
+    },
+    allowTouchMove: true,
+  });
+})();
+
+
 });

@@ -100,6 +100,94 @@ Template Name: Home Page-2
     </div>
   </header>
 
+
+
+
+  <!-- ====================== About us ================================ -->
+  <!-- ====================================================== -->
+  <!-- ====================================================== -->
+  <!-- ====================================================== -->
+   <!-- =========================================================
+     ABOUT US SECTION
+========================================================= -->
+<section id="about" class="pw-about">
+  <div class="container-fluid p-0">
+    <div class="row g-0 align-items-stretch">
+
+      <!-- LEFT COLUMN: Editorial Text & Outlined Button -->
+      <div class="col-12 col-lg-6">
+        <div class="pw-about-content">
+          <h2 class="pw-about-title pw-expanded">
+            About<br />Propwood
+          </h2>
+
+          <div class="pw-about-tags">
+            <span>Exhibitions</span>
+            <span class="pw-dot">&bull;</span>
+            <span>Corporate Events</span>
+            <span class="pw-dot">&bull;</span>
+            <span>Wedding Production</span>
+          </div>
+
+          <p class="pw-about-text">
+            Propwood is an integrated design and fabrication studio with over
+            20 years of hands-on experience crafting bespoke exhibition stands,
+            corporate event environments, and architectural wedding sets across
+            India and Europe. Backed by our 6,000 sq.ft in-house workshop, we
+            blend structural precision with fine craftsmanship to deliver
+            turnkey spaces from initial 3D concept to final on-site handover.
+          </p>
+
+          <a href="#contact" class="pw-btn-outline">
+            Explore Our Story <span class="pw-arrow">&#8599;</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: Full-Bleed Photograph -->
+      <!-- RIGHT COLUMN: Full-Bleed Autoplay Image Swiper -->
+      <div class="col-12 col-lg-6">
+        <div class="pw-about-media">
+          <div id="pwAboutSwiper" class="swiper pw-about-swiper">
+            <div class="swiper-wrapper">
+
+              <div class="swiper-slide">
+                <img
+                  src="https://propwood.in/beta/wp-content/uploads/2026/12/cta-image.jpeg"
+                  alt="Propwood Exhibition and Event Fabrication"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="swiper-slide">
+                <img
+                  src="https://propwood.in/beta/wp-content/uploads/2026/12/service-international.webp"
+                  alt="Custom Exhibition Stand"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="swiper-slide">
+                <img
+                  src="https://propwood.in/beta/wp-content/uploads/2026/12/work-kehem.webp"
+                  alt="Corporate Event Production"
+                  loading="lazy"
+                />
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+
+
+
   <!-- =========================================================
        SERVICES /  SECTION (Sticky Left, Scrollable Right)
   ========================================================= -->
