@@ -10,6 +10,16 @@ Template Name: Home Page-2
 <head>
     <meta charset="<?php bloginfo( 'charset' ); ?>">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exhibition Stand Designer & Fabricator in India | Propwood</title>
+
+    <meta name="description" content="Exhibition stand design and fabrication, events and weddings across India, Europe and Dubai. 20+ years' experience. Get a free 3D stand design.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Exhibition Stand Designer &amp; Fabricator in India | Propwood">
+<meta property="og:description" content="Exhibition stand design and fabrication, events and weddings across India, Europe and Dubai. 20+ years' experience. Get a free 3D stand design.">
+<meta property="og:url" content="https://propwood.in/">
+<meta property="og:image" content="https://propwood.in/beta/wp-content/uploads/2026/12/cta-image.jpeg">
+<meta name="twitter:card" content="summary_large_image">
     
   <!-- Bootstrap 5.3 CSS -->
   <link
@@ -845,7 +855,7 @@ Template Name: Home Page-2
       <div class="col-12 col-lg-7">
         <p class="pw-section-eyebrow mb-2">Showreel &amp; Case Studies</p>
         <h2 class="pw-section-title pw-expanded text-white mb-0">
-         Step inside
+         What we Build
         </h2>
       </div>
       <div class="col-12 col-lg-5 d-flex justify-content-lg-end">
